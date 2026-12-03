@@ -5,20 +5,16 @@
   },
   "departments": [
     {
-      "evidence": [
-        "codex调用记录.md"
-      ],
+      "evidence": [],
       "id": "dept-01",
-      "jobs": [
-        "JB09356"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "近 3 小时有进行中的调用。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "报一",
-      "sinceMinutes": 4,
+      "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "报价区"
     },
@@ -412,7 +408,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T22:20:35+11:00",
+  "generatedAt": "2026-12-03T22:21:41+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -421,12 +417,12 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T22:16:27+11:00",
+      "modifiedAt": "2026-12-03T22:21:04+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T22:13:15+11:00",
+      "modifiedAt": "2026-12-03T22:21:04+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -436,7 +432,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T22:19:56+11:00",
+      "modifiedAt": "2026-12-03T22:20:58+11:00",
       "name": "summary.md",
       "status": "ok"
     },
