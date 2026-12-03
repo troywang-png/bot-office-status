@@ -387,28 +387,26 @@
       "zone": "技术区"
     },
     {
-      "evidence": [
-        "log.md"
-      ],
+      "evidence": [],
       "id": "dept-28",
       "jobs": [],
       "lastJob": null,
       "name": "新秘书",
-      "reason": "近 45 分钟有交接记录。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "秘书",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T02:10:07+11:00",
+  "generatedAt": "2026-12-04T02:49:57+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 1,
-    "light": "green",
-    "text": "正常"
+    "heartbeatAgeMin": 41,
+    "light": "yellow",
+    "text": "心跳旧了"
   },
   "sources": {
     "codex": {
