@@ -468,7 +468,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T12:04:34+11:00",
+  "generatedAt": "2026-12-03T12:05:08+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -482,7 +482,7 @@
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T12:04:32+11:00",
+      "modifiedAt": "2026-12-03T12:04:34+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -492,7 +492,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T12:03:45+11:00",
+      "modifiedAt": "2026-12-03T12:04:47+11:00",
       "name": "summary.md",
       "status": "ok"
     },
