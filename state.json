@@ -1,6 +1,5 @@
 {
   "addresses": {
-    "JB09356": "36 Gerald St, Murrumbeena",
     "JB09427": "247 Oban Rd, Ringwood North"
   },
   "departments": [
@@ -318,18 +317,16 @@
       "zone": "技术区"
     },
     {
-      "evidence": [
-        "log.md"
-      ],
+      "evidence": [],
       "id": "dept-23",
       "jobs": [],
       "lastJob": null,
       "name": "技术部门二",
-      "reason": "近 45 分钟有交接记录。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "技二",
       "sinceMinutes": null,
       "standby": true,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "技术区"
     },
@@ -390,30 +387,26 @@
       "zone": "技术区"
     },
     {
-      "evidence": [
-        "log.md"
-      ],
+      "evidence": [],
       "id": "dept-28",
-      "jobs": [
-        "JB09356"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "新秘书",
-      "reason": "近 45 分钟有交接记录。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "秘书",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T22:26:10+11:00",
+  "generatedAt": "2026-12-03T23:33:27+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 1,
-    "light": "green",
-    "text": "正常"
+    "heartbeatAgeMin": 68,
+    "light": "yellow",
+    "text": "心跳旧了"
   },
   "sources": {
     "codex": {
