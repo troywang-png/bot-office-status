@@ -130,7 +130,7 @@
       "name": "办公室部门二",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "办二",
-      "sinceMinutes": 28,
+      "sinceMinutes": 29,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -405,10 +405,10 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T03:19:07+11:00",
+  "generatedAt": "2026-12-04T03:20:11+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 18,
+    "heartbeatAgeMin": 0,
     "light": "green",
     "text": "正常"
   },
@@ -429,7 +429,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T03:00:18+11:00",
+      "modifiedAt": "2026-12-04T03:19:22+11:00",
       "name": "summary.md",
       "status": "ok"
     },
