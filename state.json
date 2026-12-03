@@ -25,9 +25,9 @@
       ],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "有 1 项等你确认；最早一项已等 36 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 37 分钟。",
       "shortName": "报一",
-      "sinceMinutes": 36,
+      "sinceMinutes": 37,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -43,9 +43,9 @@
       ],
       "lastJob": null,
       "name": "报价部门二",
-      "reason": "有 1 项等你确认；最早一项已等 49 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 50 分钟。",
       "shortName": "报二",
-      "sinceMinutes": 49,
+      "sinceMinutes": 50,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -161,9 +161,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门二",
-      "reason": "有 1 项等你确认；最早一项已等 4 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 5 分钟。",
       "shortName": "办二",
-      "sinceMinutes": 4,
+      "sinceMinutes": 5,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -416,7 +416,8 @@
     {
       "evidence": [
         "codex调用记录.md",
-        "Job承办表.md"
+        "Job承办表.md",
+        "log.md"
       ],
       "id": "dept-25",
       "jobs": [
@@ -424,7 +425,7 @@
       ],
       "lastJob": null,
       "name": "技术部门四",
-      "reason": "近 3 小时有进行中的调用；今天首次接的事项尚未收口。",
+      "reason": "近 3 小时有进行中的调用；今天首次接的事项尚未收口；近 45 分钟有交接记录。",
       "shortName": "技四",
       "sinceMinutes": null,
       "standby": true,
@@ -458,9 +459,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 135 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 136 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 135,
+      "sinceMinutes": 136,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -481,7 +482,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T15:35:20+11:00",
+  "generatedAt": "2026-12-03T15:36:25+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -495,7 +496,7 @@
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T15:30:39+11:00",
+      "modifiedAt": "2026-12-03T15:35:26+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -505,7 +506,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T15:34:38+11:00",
+      "modifiedAt": "2026-12-03T15:35:41+11:00",
       "name": "summary.md",
       "status": "ok"
     },
