@@ -378,11 +378,11 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门二",
-      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "reason": "今天首次接的事项尚未收口。",
       "shortName": "技二",
       "sinceMinutes": null,
       "standby": true,
-      "state": "unknown",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "技术区"
     },
@@ -474,7 +474,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T12:37:49+11:00",
+  "generatedAt": "2026-12-03T12:38:24+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -488,17 +488,17 @@
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T12:37:44+11:00",
+      "modifiedAt": "2026-12-03T12:38:12+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-03T12:34:22+11:00",
+      "modifiedAt": "2026-12-03T12:38:12+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T12:36:59+11:00",
+      "modifiedAt": "2026-12-03T12:38:01+11:00",
       "name": "summary.md",
       "status": "ok"
     },
