@@ -475,7 +475,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T13:15:18+11:00",
+  "generatedAt": "2026-12-03T13:15:53+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -499,7 +499,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T13:14:22+11:00",
+      "modifiedAt": "2026-12-03T13:15:24+11:00",
       "name": "summary.md",
       "status": "ok"
     },
