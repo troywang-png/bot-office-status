@@ -388,13 +388,14 @@
     },
     {
       "evidence": [
+        "codex调用记录.md",
         "Job承办表.md"
       ],
       "id": "dept-24",
       "jobs": [],
       "lastJob": null,
       "name": "技术部门三",
-      "reason": "今天首次接的事项尚未收口。",
+      "reason": "近 3 小时有进行中的调用；今天首次接的事项尚未收口。",
       "shortName": "技三",
       "sinceMinutes": null,
       "standby": true,
@@ -470,7 +471,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T12:09:05+11:00",
+  "generatedAt": "2026-12-03T12:09:40+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -479,7 +480,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T12:03:55+11:00",
+      "modifiedAt": "2026-12-03T12:09:16+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
