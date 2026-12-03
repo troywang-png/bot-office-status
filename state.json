@@ -16,7 +16,7 @@
       "name": "报价部门",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "报一",
-      "sinceMinutes": 2,
+      "sinceMinutes": 3,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -377,7 +377,7 @@
       "name": "技术部门五",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技五",
-      "sinceMinutes": 17,
+      "sinceMinutes": 18,
       "standby": true,
       "state": "busy",
       "waitingCount": 0,
@@ -402,7 +402,9 @@
         "log.md"
       ],
       "id": "dept-28",
-      "jobs": [],
+      "jobs": [
+        "JB09356"
+      ],
       "lastJob": null,
       "name": "新秘书",
       "reason": "近 45 分钟有交接记录。",
@@ -414,7 +416,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T22:05:29+11:00",
+  "generatedAt": "2026-12-03T22:06:34+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -423,7 +425,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T22:04:21+11:00",
+      "modifiedAt": "2026-12-03T22:06:12+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -438,7 +440,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T22:05:25+11:00",
+      "modifiedAt": "2026-12-03T22:06:28+11:00",
       "name": "summary.md",
       "status": "ok"
     },
