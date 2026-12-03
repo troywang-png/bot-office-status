@@ -358,17 +358,20 @@
     },
     {
       "evidence": [
-        "codex调用记录.md"
+        "Job承办表.md"
       ],
       "id": "dept-22",
-      "jobs": [],
+      "jobs": [
+        "JB04014",
+        "JB09194"
+      ],
       "lastJob": null,
       "name": "技术部门",
-      "reason": "近 3 小时有进行中的调用。",
+      "reason": "承办状态注明需要核实。",
       "shortName": "技一",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "unknown",
       "waitingCount": 0,
       "zone": "技术区"
     },
@@ -476,7 +479,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T12:15:16+11:00",
+  "generatedAt": "2026-12-03T12:15:50+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -485,7 +488,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T12:10:45+11:00",
+      "modifiedAt": "2026-12-03T12:15:24+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
