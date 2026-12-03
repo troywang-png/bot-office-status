@@ -203,7 +203,8 @@ function syncAnimation(){
 }
 motion.addEventListener('change',syncAnimation);
 // 办公室采用固定逻辑坐标；HTML 名牌通过百分比对齐同一桌位。
-const canvas=$('office'),ctx=canvas.getContext('2d'),W=960,H=1080;
+const canvas=$('office'),ctx=canvas.getContext('2d'),W=960;
+let H=1080,rowStep=180,frontY=540;
 const officeZones=[
  {name:'报价区',x:16,y:76,w:452,h:430,color:'#48e2e5',floor:'#152d3a'},
  {name:'办公室区',x:492,y:76,w:452,h:430,color:'#ee78cd',floor:'#30273d'},
@@ -215,9 +216,9 @@ function text(str,x,y,c='#a9bed5',size=7,align='left'){ctx.font=`${size}px syste
 function line(x,y,w,c){rect(x,y,w,1,c)}
 function position(p){
  const z=officeZones.find(z=>z.name===p.zone);
- if(!z)return{x:480,y:540};
+ if(!z)return{x:480,y:frontY};
  const i=people.filter(q=>q.zone===p.zone).findIndex(q=>q.id===p.id);
- return{x:z.x+60+(i%4)*110,y:z.y+43+Math.floor(i/4)*180};
+ return{x:z.x+60+(i%4)*110,y:z.y+43+Math.floor(i/4)*rowStep};
 }
 function renderNameplates(){
  const layer=$('nameplates'),focusedId=document.activeElement?.dataset?.departmentId;
@@ -228,15 +229,36 @@ function renderNameplates(){
   b.className='nameplate '+p.state+(p.state==='waiting'?' waiting-flash':'');
   b.dataset.departmentId=p.id;b.dataset.state=p.state;
   b.style.left=((front?515:pos.x-52)/W*100)+'%';
-  b.style.top=((front?523:pos.y+30)/H*100)+'%';
+  b.style.top=((front?frontY-17:pos.y+30)/H*100)+'%';
   b.style.width=((front?220:104)/W*100)+'%';
   b.setAttribute('aria-label',p.name+'，'+statusSentence(p)+'，查看详情');b.setAttribute('aria-haspopup','dialog');
   const name=document.createElement('span');name.className='plate-name';name.textContent=p.name;
-  const status=document.createElement('span');status.className='plate-status';status.textContent=statusSentence(p);
+  const status=document.createElement('span');status.className='plate-status';status.style.fontSize=jobIds(p.jobs).length>1?'12px':'';status.textContent=statusSentence(p);
   b.append(name,status);b.addEventListener('click',()=>showDetail(p.id));layer.append(b);
   if(focusedId===p.id)restoreFocus=b;if(selected===p.id)lastFocus=b;
  }
+ // 按真实换行高度扩展两排座位与中央过道，保证长地址也不会相互覆盖。
+ const scale=($('sceneWrap').clientWidth||1600)/W;
+ const buttons=[...layer.children];
+ const height=b=>(b.offsetHeight||108)/scale;
+ const seats=buttons.filter(b=>b.dataset.departmentId!==people.find(p=>p.zone==='中央前台')?.id);
+ rowStep=Math.max(180,...seats.map(b=>height(b)+60));
+ const zoneHeight=rowStep*2+70;
+ const front=buttons.find(b=>b.dataset.departmentId===people.find(p=>p.zone==='中央前台')?.id);
+ const aisle=Math.max(114,(front?height(front):0)+40);
+ officeZones.forEach((z,i)=>{z.y=i<2?76:76+zoneHeight+aisle;z.h=zoneHeight});
+ frontY=76+zoneHeight+34;H=officeZones[2].y+zoneHeight+30;
+ canvas.height=Math.ceil(H);
+ for(const b of buttons){const p=people.find(p=>p.id===b.dataset.departmentId),pos=position(p);
+  b.style.top=((p.zone==='中央前台'?frontY-17:pos.y+30)/H*100)+'%';
+ }
  if(restoreFocus)restoreFocus.focus();
+}
+if(typeof ResizeObserver!=='undefined'){
+ let previousWidth=0;
+ new ResizeObserver(entries=>{const width=entries[0].contentRect.width;
+  if(width!==previousWidth){previousWidth=width;if(activeView==='office'){renderNameplates();drawOffice(time)}}
+ }).observe($('sceneWrap'));
 }
 function plant(x,y){rect(x-5,y,10,7,'#263854');rect(x-4,y+1,8,2,'#64517a');rect(x,y-12,1,13,'#4ca59a');rect(x-5,y-9,5,3,'#37857d');rect(x+1,y-13,4,4,'#5fbaa0');rect(x-3,y-16,3,5,'#4fa98d');rect(x+2,y-6,5,2,'#3b978b')}
 function city(x,y,w,h){
@@ -273,13 +295,13 @@ function background(){
   text(members.length+' 席',z.x+z.w-18,z.y+13,'#b3c7d5',10,'right');members.forEach(desk);
  });
  // 中央前台与过道；盆栽和机柜沿墙放置，给桌位留出空间。
- line(56,563,300,'#3e5367');line(766,563,138,'#3e5367');
- plant(32,577);plant(924,577);plant(218,53);plant(741,53);
- rect(439,566,70,22,'#080f1f');rect(440,564,68,17,'#34485e');line(440,564,68,'#a2b8c9');
- rect(442,581,64,12,'#1b3148');line(445,589,58,'#51c7d0');
- text('中央前台',379,541,'#a4e7e8',13,'right');
- for(const x of [25,916]){rect(x,1058,18,17,'#0b1325');line(x+3,1062,12,'#536b83');line(x+3,1066,12,'#536b83');rect(x+3,1070,3,2,'#58e2db')}
- for(let i=0;i<9;i++)rect(431+i*12,1067,5,2,!motion.matches&&i===Math.floor(sceneTime)%9?'#6ce3dc':'#355571');
+ line(56,frontY+23,300,'#3e5367');line(766,frontY+23,138,'#3e5367');
+ plant(32,frontY+37);plant(924,frontY+37);plant(218,53);plant(741,53);
+ rect(439,frontY+26,70,22,'#080f1f');rect(440,frontY+24,68,17,'#34485e');line(440,frontY+24,68,'#a2b8c9');
+ rect(442,frontY+41,64,12,'#1b3148');line(445,frontY+49,58,'#51c7d0');
+ text('中央前台',379,frontY+1,'#a4e7e8',13,'right');
+ for(const x of [25,916]){rect(x,H-22,18,17,'#0b1325');line(x+3,H-18,12,'#536b83');line(x+3,H-14,12,'#536b83');rect(x+3,H-10,3,2,'#58e2db')}
+ for(let i=0;i<9;i++)rect(431+i*12,H-13,5,2,!motion.matches&&i===Math.floor(sceneTime)%9?'#6ce3dc':'#355571');
 }
 function character(p){
  const pos=position(p);let x=pos.x,y=pos.y;p.walk=0;
