@@ -373,13 +373,14 @@
     {
       "evidence": [
         "codex调用记录.md",
-        "Job承办表.md"
+        "Job承办表.md",
+        "log.md"
       ],
       "id": "dept-23",
       "jobs": [],
       "lastJob": null,
       "name": "技术部门二",
-      "reason": "近 3 小时有进行中的调用；今天首次接的事项尚未收口。",
+      "reason": "近 3 小时有进行中的调用；今天首次接的事项尚未收口；近 45 分钟有交接记录。",
       "shortName": "技二",
       "sinceMinutes": null,
       "standby": true,
@@ -406,8 +407,7 @@
     },
     {
       "evidence": [
-        "Job承办表.md",
-        "log.md"
+        "Job承办表.md"
       ],
       "id": "dept-25",
       "jobs": [
@@ -415,7 +415,7 @@
       ],
       "lastJob": null,
       "name": "技术部门四",
-      "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
+      "reason": "今天首次接的事项尚未收口。",
       "shortName": "技四",
       "sinceMinutes": null,
       "standby": true,
@@ -475,10 +475,10 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T12:39:28+11:00",
+  "generatedAt": "2026-12-03T12:40:02+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 0,
+    "heartbeatAgeMin": 1,
     "light": "green",
     "text": "正常"
   },
