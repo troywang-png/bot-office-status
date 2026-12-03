@@ -6,6 +6,7 @@
     "JB09209": "118 Doncaster Rd, Balwyn North",
     "JB09269": "8 Michellan Ct, Donvale",
     "JB09284": "070/211 La Trobe St, Melbourne",
+    "JB09338": "6 Fairway Rd, Doncaster",
     "JB09352": "7/9 Saint James Rd, Armadale",
     "JB09373": "19 Triton Dr",
     "JB09414": "7 Glengarry Ave, Burwood",
@@ -121,16 +122,20 @@
       "zone": "报价区"
     },
     {
-      "evidence": [],
+      "evidence": [
+        "Job承办表.md"
+      ],
       "id": "dept-07",
-      "jobs": [],
+      "jobs": [
+        "JB09338"
+      ],
       "lastJob": null,
       "name": "报价部门七",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "今天首次接的事项尚未收口。",
       "shortName": "报七",
       "sinceMinutes": null,
       "standby": false,
-      "state": "idle",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "报价区"
     },
@@ -483,7 +488,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T21:08:26+11:00",
+  "generatedAt": "2026-12-03T21:09:31+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -497,17 +502,17 @@
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T21:02:29+11:00",
+      "modifiedAt": "2026-12-03T21:08:28+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-03T21:02:39+11:00",
+      "modifiedAt": "2026-12-03T21:08:35+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T21:08:05+11:00",
+      "modifiedAt": "2026-12-03T21:09:07+11:00",
       "name": "summary.md",
       "status": "ok"
     },
