@@ -129,7 +129,7 @@ function validShortAddr(value){
  if(/\b(?:Pty|Ltd|Group|Constructions?|Homes?|Build(?:ers|ing)?|Holdings?|Limited|Corporation|Company|Enterprises?|Services?)\b|http|www|[0-9]{8,}/i.test(value))return false;
  const number='[0-9]{1,4}[A-Za-z]?(?:-[0-9]{1,4}[A-Za-z]?)?';
  const word="[A-Za-z]+(?:['.-][A-Za-z]+)*\\.?";
- const types='St|Rd|Ave|Dr|Ct|Cres|Pl|Pde|Blvd|Tce|Lane|Way|Close|Grove|Hwy';
+ const types='Street|Road|Avenue|Drive|Court|Crescent|Place|Parade|Boulevard|Terrace|Highway|St|Rd|Ave|Dr|Ct|Cres|Pl|Pde|Blvd|Tce|Lane|Way|Close|Grove|Hwy';
  const pattern='^(?:(?:Unit |Shop )?'+number+'/)?'+number+' (?:'+word+' ){1,8}(?:'+types+')(?:, '+word+'(?: '+word+'){0,5})?$';
  return new RegExp(pattern,'i').test(value);
 }
