@@ -30,7 +30,7 @@
       "name": "报价部门二",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "报二",
-      "sinceMinutes": 7,
+      "sinceMinutes": 8,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -317,7 +317,7 @@
       "name": "技术部门",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技一",
-      "sinceMinutes": 15,
+      "sinceMinutes": 16,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -347,7 +347,7 @@
       "name": "技术部门三",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技三",
-      "sinceMinutes": 15,
+      "sinceMinutes": 16,
       "standby": true,
       "state": "busy",
       "waitingCount": 0,
@@ -414,12 +414,12 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T00:27:16+11:00",
+  "generatedAt": "2026-12-04T00:28:21+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
-    "light": "green",
-    "text": "正常"
+    "light": "red",
+    "text": "已停"
   },
   "sources": {
     "codex": {
@@ -438,7 +438,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T00:27:11+11:00",
+      "modifiedAt": "2026-12-04T00:28:14+11:00",
       "name": "summary.md",
       "status": "ok"
     },
