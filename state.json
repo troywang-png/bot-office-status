@@ -3,7 +3,8 @@
     {
       "evidence": [
         "codex调用记录.md",
-        "Job承办表.md"
+        "Job承办表.md",
+        "log.md"
       ],
       "id": "dept-01",
       "jobs": [
@@ -11,7 +12,7 @@
       ],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "近 3 小时有进行中的调用；今天首次接的事项尚未收口。",
+      "reason": "近 3 小时有进行中的调用；今天首次接的事项尚未收口；近 45 分钟有交接记录。",
       "shortName": "报一",
       "sinceMinutes": null,
       "standby": false,
@@ -161,8 +162,7 @@
     },
     {
       "evidence": [
-        "Job承办表.md",
-        "log.md"
+        "Job承办表.md"
       ],
       "id": "dept-10",
       "jobs": [
@@ -170,7 +170,7 @@
       ],
       "lastJob": null,
       "name": "办公室部门三",
-      "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
+      "reason": "今天首次接的事项尚未收口。",
       "shortName": "办三",
       "sinceMinutes": null,
       "standby": false,
@@ -218,7 +218,6 @@
     },
     {
       "evidence": [
-        "codex调用记录.md",
         "Job承办表.md",
         "log.md"
       ],
@@ -228,7 +227,7 @@
       ],
       "lastJob": null,
       "name": "办公室部门六",
-      "reason": "近 3 小时有进行中的调用；今天首次接的事项尚未收口；近 45 分钟有交接记录。",
+      "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
       "shortName": "办六",
       "sinceMinutes": null,
       "standby": false,
@@ -480,7 +479,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T12:29:52+11:00",
+  "generatedAt": "2026-12-03T12:30:28+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -489,7 +488,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T12:26:34+11:00",
+      "modifiedAt": "2026-12-03T12:30:03+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
