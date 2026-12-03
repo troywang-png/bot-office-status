@@ -1,0 +1,504 @@
+{
+  "departments": [
+    {
+      "evidence": [
+        "Job承办表.md",
+        "log.md"
+      ],
+      "id": "dept-01",
+      "jobs": [
+        "JB09209"
+      ],
+      "lastJob": null,
+      "name": "报价部门",
+      "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
+      "shortName": "报一",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "busy",
+      "waitingCount": 0,
+      "zone": "报价区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-02",
+      "jobs": [
+        "JB09425"
+      ],
+      "lastJob": null,
+      "name": "报价部门二",
+      "reason": "今天首次接的事项尚未收口。",
+      "shortName": "报二",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "busy",
+      "waitingCount": 0,
+      "zone": "报价区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-03",
+      "jobs": [
+        "JB09408"
+      ],
+      "lastJob": null,
+      "name": "报价部门三",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "报三",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "报价区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-04",
+      "jobs": [
+        "JB09414"
+      ],
+      "lastJob": null,
+      "name": "报价部门四",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "报四",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "报价区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-05",
+      "jobs": [],
+      "lastJob": null,
+      "name": "报价部门五",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "报五",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "报价区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-06",
+      "jobs": [],
+      "lastJob": null,
+      "name": "报价部门六",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "报六",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "报价区"
+    },
+    {
+      "evidence": [],
+      "id": "dept-07",
+      "jobs": [],
+      "lastJob": null,
+      "name": "报价部门七",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "shortName": "报七",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "idle",
+      "waitingCount": 0,
+      "zone": "报价区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-08",
+      "jobs": [
+        "JB04014",
+        "JB07109"
+      ],
+      "lastJob": null,
+      "name": "办公室部门一",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "办一",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "办公室区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-09",
+      "jobs": [
+        "JB07990",
+        "JB08629",
+        "JB08733",
+        "JB09395"
+      ],
+      "lastJob": null,
+      "name": "办公室部门二",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "办二",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "办公室区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md",
+        "log.md"
+      ],
+      "id": "dept-10",
+      "jobs": [
+        "JB09421"
+      ],
+      "lastJob": null,
+      "name": "办公室部门三",
+      "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
+      "shortName": "办三",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "busy",
+      "waitingCount": 0,
+      "zone": "办公室区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md",
+        "log.md"
+      ],
+      "id": "dept-11",
+      "jobs": [
+        "JB09425"
+      ],
+      "lastJob": null,
+      "name": "办公室部门四",
+      "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
+      "shortName": "办四",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "busy",
+      "waitingCount": 0,
+      "zone": "办公室区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-12",
+      "jobs": [
+        "JB08937",
+        "JB09426"
+      ],
+      "lastJob": null,
+      "name": "办公室部门五",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "办五",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "办公室区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-13",
+      "jobs": [],
+      "lastJob": null,
+      "name": "办公室部门六",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "办六",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "办公室区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-14",
+      "jobs": [],
+      "lastJob": null,
+      "name": "办公室部门七",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "办七",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "办公室区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-15",
+      "jobs": [
+        "JB08713"
+      ],
+      "lastJob": null,
+      "name": "办公室部门八",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "办八",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "办公室区"
+    },
+    {
+      "evidence": [],
+      "id": "dept-16",
+      "jobs": [],
+      "lastJob": null,
+      "name": "审核部门",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "shortName": "审一",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "idle",
+      "waitingCount": 0,
+      "zone": "审核区"
+    },
+    {
+      "evidence": [],
+      "id": "dept-17",
+      "jobs": [],
+      "lastJob": null,
+      "name": "审核部门二",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "shortName": "审二",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "idle",
+      "waitingCount": 0,
+      "zone": "审核区"
+    },
+    {
+      "evidence": [],
+      "id": "dept-18",
+      "jobs": [],
+      "lastJob": null,
+      "name": "审核部门三",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "shortName": "审三",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "idle",
+      "waitingCount": 0,
+      "zone": "审核区"
+    },
+    {
+      "evidence": [],
+      "id": "dept-19",
+      "jobs": [],
+      "lastJob": null,
+      "name": "审核部门四",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "shortName": "审四",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "idle",
+      "waitingCount": 0,
+      "zone": "审核区"
+    },
+    {
+      "evidence": [],
+      "id": "dept-20",
+      "jobs": [],
+      "lastJob": null,
+      "name": "审核部门五",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "shortName": "审五",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "idle",
+      "waitingCount": 0,
+      "zone": "审核区"
+    },
+    {
+      "evidence": [],
+      "id": "dept-21",
+      "jobs": [],
+      "lastJob": null,
+      "name": "审核部门六",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "shortName": "审六",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "idle",
+      "waitingCount": 0,
+      "zone": "审核区"
+    },
+    {
+      "evidence": [
+        "codex调用记录.md"
+      ],
+      "id": "dept-22",
+      "jobs": [],
+      "lastJob": null,
+      "name": "技术部门",
+      "reason": "近 3 小时有进行中的调用。",
+      "shortName": "技一",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "busy",
+      "waitingCount": 0,
+      "zone": "技术区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-23",
+      "jobs": [],
+      "lastJob": null,
+      "name": "技术部门二",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "技二",
+      "sinceMinutes": null,
+      "standby": true,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "技术区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-24",
+      "jobs": [],
+      "lastJob": null,
+      "name": "技术部门三",
+      "reason": "今天首次接的事项尚未收口。",
+      "shortName": "技三",
+      "sinceMinutes": null,
+      "standby": true,
+      "state": "busy",
+      "waitingCount": 0,
+      "zone": "技术区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md",
+        "log.md"
+      ],
+      "id": "dept-25",
+      "jobs": [
+        "JB09421"
+      ],
+      "lastJob": null,
+      "name": "技术部门四",
+      "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
+      "shortName": "技四",
+      "sinceMinutes": null,
+      "standby": true,
+      "state": "busy",
+      "waitingCount": 0,
+      "zone": "技术区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-26",
+      "jobs": [],
+      "lastJob": null,
+      "name": "技术部门五",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "shortName": "技五",
+      "sinceMinutes": null,
+      "standby": true,
+      "state": "unknown",
+      "waitingCount": 0,
+      "zone": "技术区"
+    },
+    {
+      "evidence": [
+        "Job承办表.md"
+      ],
+      "id": "dept-27",
+      "jobs": [],
+      "lastJob": null,
+      "name": "技术部门六",
+      "reason": "今天首次接的事项尚未收口。",
+      "shortName": "技六",
+      "sinceMinutes": null,
+      "standby": true,
+      "state": "busy",
+      "waitingCount": 0,
+      "zone": "技术区"
+    },
+    {
+      "evidence": [
+        "log.md"
+      ],
+      "id": "dept-28",
+      "jobs": [],
+      "lastJob": null,
+      "name": "新秘书",
+      "reason": "近 45 分钟有交接记录。",
+      "shortName": "秘书",
+      "sinceMinutes": null,
+      "standby": false,
+      "state": "busy",
+      "waitingCount": 0,
+      "zone": "中央前台"
+    }
+  ],
+  "generatedAt": "2026-12-03T12:01:55+11:00",
+  "loop": {
+    "allGreen": "no",
+    "heartbeatAgeMin": 0,
+    "light": "green",
+    "text": "正常"
+  },
+  "sources": {
+    "codex": {
+      "modifiedAt": "2026-12-03T12:01:34+11:00",
+      "name": "codex调用记录.md",
+      "status": "ok"
+    },
+    "handoffs": {
+      "modifiedAt": "2026-12-03T11:57:20+11:00",
+      "name": "log.md",
+      "status": "ok"
+    },
+    "jobs": {
+      "modifiedAt": "2026-12-03T11:51:32+11:00",
+      "name": "Job承办表.md",
+      "status": "ok"
+    },
+    "summary": {
+      "modifiedAt": "2026-12-03T12:01:40+11:00",
+      "name": "summary.md",
+      "status": "ok"
+    },
+    "waiting": {
+      "modifiedAt": "2026-12-03T10:56:07+11:00",
+      "name": "待确认清单.md",
+      "status": "ok"
+    }
+  },
+  "waitingTotal": 0
+}
