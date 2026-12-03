@@ -482,7 +482,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T21:01:57+11:00",
+  "generatedAt": "2026-12-03T21:03:01+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -496,17 +496,17 @@
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T18:20:37+11:00",
+      "modifiedAt": "2026-12-03T21:02:29+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-03T17:34:32+11:00",
+      "modifiedAt": "2026-12-03T21:02:39+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T21:01:50+11:00",
+      "modifiedAt": "2026-12-03T21:02:53+11:00",
       "name": "summary.md",
       "status": "ok"
     },
