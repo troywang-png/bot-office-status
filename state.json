@@ -28,12 +28,12 @@
       ],
       "lastJob": null,
       "name": "报价部门二",
-      "reason": "近 3 小时有进行中的调用。",
+      "reason": "有 1 项等你确认；最早一项已等 0 分钟。",
       "shortName": "报二",
-      "sinceMinutes": 8,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "busy",
-      "waitingCount": 0,
+      "state": "waiting",
+      "waitingCount": 1,
       "zone": "报价区"
     },
     {
@@ -317,7 +317,7 @@
       "name": "技术部门",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技一",
-      "sinceMinutes": 16,
+      "sinceMinutes": 17,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -347,7 +347,7 @@
       "name": "技术部门三",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技三",
-      "sinceMinutes": 16,
+      "sinceMinutes": 17,
       "standby": true,
       "state": "busy",
       "waitingCount": 0,
@@ -414,16 +414,16 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T00:28:21+11:00",
+  "generatedAt": "2026-12-04T00:29:26+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
-    "light": "red",
-    "text": "已停"
+    "light": "green",
+    "text": "正常"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-04T00:24:49+11:00",
+      "modifiedAt": "2026-12-04T00:28:58+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -438,15 +438,15 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T00:28:14+11:00",
+      "modifiedAt": "2026-12-04T00:28:27+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-04T00:20:06+11:00",
+      "modifiedAt": "2026-12-04T00:28:36+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
   },
-  "waitingTotal": 0
+  "waitingTotal": 1
 }
