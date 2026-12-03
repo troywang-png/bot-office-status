@@ -247,8 +247,8 @@ function renderNameplates(){
  const front=buttons.find(b=>b.dataset.departmentId===people.find(p=>p.zone==='中央前台')?.id);
  const aisle=Math.max(114,(front?height(front):0)+40);
  officeZones.forEach((z,i)=>{z.y=i<2?76:76+zoneHeight+aisle;z.h=zoneHeight});
- frontY=76+zoneHeight+34;H=officeZones[2].y+zoneHeight+30;
- canvas.height=Math.ceil(H);
+ frontY=76+zoneHeight+34;H=Math.ceil(officeZones[2].y+zoneHeight+30);
+ canvas.height=H;
  for(const b of buttons){const p=people.find(p=>p.id===b.dataset.departmentId),pos=position(p);
   b.style.top=((p.zone==='中央前台'?frontY-17:pos.y+30)/H*100)+'%';
  }
