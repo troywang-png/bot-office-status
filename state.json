@@ -72,7 +72,7 @@
     },
     {
       "evidence": [
-        "待确认清单.md"
+        "Job承办表.md"
       ],
       "id": "dept-04",
       "jobs": [
@@ -80,12 +80,12 @@
       ],
       "lastJob": null,
       "name": "报价部门四",
-      "reason": "有 1 项等你确认；最早一项已等 3 分钟。",
+      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
       "shortName": "报四",
-      "sinceMinutes": 3,
+      "sinceMinutes": null,
       "standby": false,
-      "state": "waiting",
-      "waitingCount": 1,
+      "state": "unknown",
+      "waitingCount": 0,
       "zone": "报价区"
     },
     {
@@ -222,9 +222,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门五",
-      "reason": "有 1 项等你确认；最早一项已等 3 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 4 分钟。",
       "shortName": "办五",
-      "sinceMinutes": 3,
+      "sinceMinutes": 4,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -486,7 +486,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T21:18:12+11:00",
+  "generatedAt": "2026-12-03T21:19:17+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -500,7 +500,7 @@
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T21:08:28+11:00",
+      "modifiedAt": "2026-12-03T21:18:15+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -510,15 +510,15 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T21:17:25+11:00",
+      "modifiedAt": "2026-12-03T21:18:28+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-03T21:17:03+11:00",
+      "modifiedAt": "2026-12-03T21:19:14+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
   },
-  "waitingTotal": 3
+  "waitingTotal": 2
 }
