@@ -44,9 +44,9 @@
       ],
       "lastJob": null,
       "name": "报价部门二",
-      "reason": "有 1 项等你确认；最早一项已等 197 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 198 分钟。",
       "shortName": "报二",
-      "sinceMinutes": 197,
+      "sinceMinutes": 198,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -54,8 +54,7 @@
     },
     {
       "evidence": [
-        "Job承办表.md",
-        "log.md"
+        "待确认清单.md"
       ],
       "id": "dept-03",
       "jobs": [
@@ -63,12 +62,12 @@
       ],
       "lastJob": null,
       "name": "报价部门三",
-      "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
+      "reason": "有 1 项等你确认；最早一项已等 0 分钟。",
       "shortName": "报三",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "busy",
-      "waitingCount": 0,
+      "state": "waiting",
+      "waitingCount": 1,
       "zone": "报价区"
     },
     {
@@ -461,9 +460,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 283 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 284 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 283,
+      "sinceMinutes": 284,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -486,7 +485,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T18:03:27+11:00",
+  "generatedAt": "2026-12-03T18:04:31+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -510,15 +509,15 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T18:02:54+11:00",
+      "modifiedAt": "2026-12-03T18:03:56+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-03T18:01:21+11:00",
+      "modifiedAt": "2026-12-03T18:03:37+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
   },
-  "waitingTotal": 2
+  "waitingTotal": 3
 }
