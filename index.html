@@ -370,7 +370,7 @@ function showDetail(id){if(!selected)lastFocus=document.activeElement;selected=i
 function closeDetail(){selected=null;$('backdrop').hidden=true;if(lastFocus)lastFocus.focus();lastFocus=null}
 $('close').addEventListener('click',closeDetail);$('backdrop').addEventListener('click',e=>{if(e.target===$('backdrop'))closeDetail()});
 document.addEventListener('keydown',e=>{if(!selected)return;if(e.key==='Escape')closeDetail();if(e.key==='Tab'){e.preventDefault();$('close').focus()}});
-const STATE_URL='https://raw.githubusercontent.com/troywang-png/bot-office-status/main/state.json'; // 读仓库 raw，避开 Pages 重建排队；?t= 防浏览器缓存，不走 API
+const STATE_URL='state.json'; // 读 Pages 自己的文件（同源）：不走 GitHub API，不会被 60 次/小时限流
 function dataFreshness(now=Date.now()){
  if(!data)return{hud:'等待首次读取',message:'正在读取 GitHub 状态…',color:'#8a9eb9'};
  const stamp=Date.parse(data.generatedAt),age=now-stamp;
