@@ -259,16 +259,14 @@
         "Job承办表.md"
       ],
       "id": "dept-15",
-      "jobs": [
-        "JB08713"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "办公室部门八",
-      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "reason": "今天首次接的事项尚未收口。",
       "shortName": "办八",
       "sinceMinutes": null,
       "standby": false,
-      "state": "unknown",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -480,7 +478,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T12:33:53+11:00",
+  "generatedAt": "2026-12-03T12:34:27+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -494,12 +492,12 @@
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T12:31:33+11:00",
+      "modifiedAt": "2026-12-03T12:34:22+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-03T12:12:39+11:00",
+      "modifiedAt": "2026-12-03T12:34:22+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
