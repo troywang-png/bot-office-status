@@ -237,14 +237,16 @@
         "Job承办表.md"
       ],
       "id": "dept-14",
-      "jobs": [],
+      "jobs": [
+        "JB09416"
+      ],
       "lastJob": null,
       "name": "办公室部门七",
-      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "reason": "今天首次接的事项尚未收口。",
       "shortName": "办七",
       "sinceMinutes": null,
       "standby": false,
-      "state": "unknown",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -466,7 +468,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T12:02:51+11:00",
+  "generatedAt": "2026-12-03T12:04:00+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -475,22 +477,22 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T12:01:34+11:00",
+      "modifiedAt": "2026-12-03T12:03:55+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T11:57:20+11:00",
+      "modifiedAt": "2026-12-03T12:03:42+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-03T11:51:32+11:00",
+      "modifiedAt": "2026-12-03T12:03:42+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T12:02:42+11:00",
+      "modifiedAt": "2026-12-03T12:03:45+11:00",
       "name": "summary.md",
       "status": "ok"
     },
