@@ -130,7 +130,7 @@
       "name": "办公室部门二",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "办二",
-      "sinceMinutes": 437,
+      "sinceMinutes": 443,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -403,10 +403,10 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T10:08:25+11:00",
+  "generatedAt": "2026-12-04T10:13:47+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 0,
+    "heartbeatAgeMin": 4,
     "light": "green",
     "text": "正常"
   },
@@ -427,7 +427,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T10:08:06+11:00",
+      "modifiedAt": "2026-12-04T10:09:10+11:00",
       "name": "summary.md",
       "status": "ok"
     },
