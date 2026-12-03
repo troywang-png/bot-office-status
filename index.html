@@ -103,7 +103,7 @@ function statusSentence(p){
 }
 let cardDrawings=[];
 function renderRoster(){
- const section=$('roster'),focusedId=document.activeElement?.dataset?..departmentId;section.replaceChildren();cardDrawings=[];
+ const section=$('roster'),focusedId=document.activeElement?.dataset?.departmentId;section.replaceChildren();cardDrawings=[];
  const totals={busy:0,idle:0,waiting:0,unknown:0};let pending=0,restoreFocus=null;
  for(const p of people){totals[p.state]++;if(p.state==='waiting')pending+=count(p.waitingCount)}
  for(const state of Object.keys(totals))$(state+'Count').textContent=String(totals[state]);
