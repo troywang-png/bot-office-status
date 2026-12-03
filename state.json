@@ -1,7 +1,5 @@
 {
   "addresses": {
-    "JB09416": "10/108 Bourke St, Melbourne",
-    "JB09425": "365 Lonsdale St, Melbourne",
     "JB09427": "247 Oban Rd, Ringwood North"
   },
   "departments": [
@@ -123,20 +121,16 @@
       "zone": "办公室区"
     },
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-09",
-      "jobs": [
-        "JB09427"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "办公室部门二",
-      "reason": "今天首次接的事项尚未收口。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "办二",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -155,20 +149,16 @@
       "zone": "办公室区"
     },
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-11",
-      "jobs": [
-        "JB09425"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "办公室部门四",
-      "reason": "今天首次接的事项尚未收口。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "办四",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -201,20 +191,16 @@
       "zone": "办公室区"
     },
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-14",
-      "jobs": [
-        "JB09416"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "办公室部门七",
-      "reason": "今天首次接的事项尚未收口。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "办七",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -384,7 +370,7 @@
       "name": "技术部门五",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技五",
-      "sinceMinutes": 8,
+      "sinceMinutes": 9,
       "standby": true,
       "state": "busy",
       "waitingCount": 0,
@@ -421,7 +407,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T21:56:50+11:00",
+  "generatedAt": "2026-12-03T21:57:55+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -430,7 +416,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T21:52:33+11:00",
+      "modifiedAt": "2026-12-03T21:57:40+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -440,12 +426,12 @@
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-03T21:44:41+11:00",
+      "modifiedAt": "2026-12-03T21:57:42+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T21:56:08+11:00",
+      "modifiedAt": "2026-12-03T21:57:10+11:00",
       "name": "summary.md",
       "status": "ok"
     },
