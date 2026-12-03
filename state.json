@@ -130,7 +130,7 @@
       "name": "办公室部门二",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "办二",
-      "sinceMinutes": 299,
+      "sinceMinutes": 300,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -305,16 +305,18 @@
       "zone": "审核区"
     },
     {
-      "evidence": [],
+      "evidence": [
+        "codex调用记录.md"
+      ],
       "id": "dept-22",
       "jobs": [],
       "lastJob": null,
       "name": "技术部门",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "技一",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "idle",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "技术区"
     },
@@ -403,21 +405,21 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T07:49:46+11:00",
+  "generatedAt": "2026-12-04T07:50:51+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 218,
-    "light": "yellow",
-    "text": "心跳旧了"
+    "heartbeatAgeMin": 0,
+    "light": "green",
+    "text": "正常"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-04T02:52:00+11:00",
+      "modifiedAt": "2026-12-04T07:50:38+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-04T02:50:28+11:00",
+      "modifiedAt": "2026-12-04T07:50:38+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -427,7 +429,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T04:11:16+11:00",
+      "modifiedAt": "2026-12-04T07:50:18+11:00",
       "name": "summary.md",
       "status": "ok"
     },
