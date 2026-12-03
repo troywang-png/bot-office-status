@@ -1,5 +1,6 @@
 {
   "addresses": {
+    "JB09301": "110 Wellington Rd, Clayton",
     "JB09427": "247 Oban Rd, Ringwood North"
   },
   "departments": [
@@ -18,16 +19,20 @@
       "zone": "报价区"
     },
     {
-      "evidence": [],
+      "evidence": [
+        "codex调用记录.md"
+      ],
       "id": "dept-02",
-      "jobs": [],
+      "jobs": [
+        "JB09301"
+      ],
       "lastJob": null,
       "name": "报价部门二",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "报二",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "idle",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "报价区"
     },
@@ -401,31 +406,31 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T23:33:27+11:00",
+  "generatedAt": "2026-12-03T23:34:32+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 68,
-    "light": "yellow",
-    "text": "心跳旧了"
+    "heartbeatAgeMin": 0,
+    "light": "green",
+    "text": "正常"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T22:23:21+11:00",
+      "modifiedAt": "2026-12-03T23:34:06+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T22:21:04+11:00",
+      "modifiedAt": "2026-12-03T23:34:06+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-03T22:23:21+11:00",
+      "modifiedAt": "2026-12-03T23:34:10+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T22:25:08+11:00",
+      "modifiedAt": "2026-12-03T23:33:54+11:00",
       "name": "summary.md",
       "status": "ok"
     },
