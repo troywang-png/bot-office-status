@@ -258,7 +258,9 @@
         "log.md"
       ],
       "id": "dept-15",
-      "jobs": [],
+      "jobs": [
+        "JB09269"
+      ],
       "lastJob": null,
       "name": "办公室部门八",
       "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
@@ -355,14 +357,13 @@
     },
     {
       "evidence": [
-        "codex调用记录.md",
         "log.md"
       ],
       "id": "dept-22",
       "jobs": [],
       "lastJob": null,
       "name": "技术部门",
-      "reason": "近 3 小时有进行中的调用；近 45 分钟有交接记录。",
+      "reason": "近 45 分钟有交接记录。",
       "shortName": "技一",
       "sinceMinutes": null,
       "standby": false,
@@ -475,7 +476,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T12:57:58+11:00",
+  "generatedAt": "2026-12-03T12:59:03+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -484,22 +485,22 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T12:50:30+11:00",
+      "modifiedAt": "2026-12-03T12:58:55+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T12:50:54+11:00",
+      "modifiedAt": "2026-12-03T12:58:40+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-03T12:38:12+11:00",
+      "modifiedAt": "2026-12-03T12:58:40+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T12:57:44+11:00",
+      "modifiedAt": "2026-12-03T12:58:47+11:00",
       "name": "summary.md",
       "status": "ok"
     },
