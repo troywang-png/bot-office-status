@@ -6,6 +6,7 @@
     "JB09209": "118 Doncaster Rd, Balwyn North",
     "JB09269": "8 Michellan Ct, Donvale",
     "JB09284": "070/211 La Trobe St, Melbourne",
+    "JB09352": "7/9 Saint James Rd, Armadale",
     "JB09373": "19 Triton Dr",
     "JB09408": "11 Dent St, Glen Iris",
     "JB09414": "7 Glengarry Ave, Burwood",
@@ -26,9 +27,9 @@
       ],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "有 1 项等你确认；最早一项已等 11 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 12 分钟。",
       "shortName": "报一",
-      "sinceMinutes": 11,
+      "sinceMinutes": 12,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -44,9 +45,9 @@
       ],
       "lastJob": null,
       "name": "报价部门二",
-      "reason": "有 1 项等你确认；最早一项已等 92 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 93 分钟。",
       "shortName": "报二",
-      "sinceMinutes": 92,
+      "sinceMinutes": 93,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -164,9 +165,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门二",
-      "reason": "有 1 项等你确认；最早一项已等 25 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 26 分钟。",
       "shortName": "办二",
-      "sinceMinutes": 25,
+      "sinceMinutes": 26,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -461,9 +462,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 178 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 179 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 178,
+      "sinceMinutes": 179,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -486,7 +487,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T16:18:32+11:00",
+  "generatedAt": "2026-12-03T16:19:37+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -500,7 +501,7 @@
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T16:07:48+11:00",
+      "modifiedAt": "2026-12-03T16:18:54+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -510,12 +511,12 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T16:18:11+11:00",
+      "modifiedAt": "2026-12-03T16:19:14+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-03T16:07:09+11:00",
+      "modifiedAt": "2026-12-03T16:19:22+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
