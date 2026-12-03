@@ -2,8 +2,7 @@
   "departments": [
     {
       "evidence": [
-        "Job承办表.md",
-        "log.md"
+        "Job承办表.md"
       ],
       "id": "dept-01",
       "jobs": [
@@ -11,7 +10,7 @@
       ],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
+      "reason": "今天首次接的事项尚未收口。",
       "shortName": "报一",
       "sinceMinutes": null,
       "standby": false,
@@ -476,7 +475,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T13:14:44+11:00",
+  "generatedAt": "2026-12-03T13:15:18+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
