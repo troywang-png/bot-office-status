@@ -26,13 +26,13 @@
 <body>
 <main class="shell">
   <div class="pending" role="status" aria-label="待确认事项数">待确认 <strong id="pendingCount">0</strong></div>
-  <header class="masthead"><div><h1>办公室实时状态</h1><p class="subtitle"><span id="peopleCount">29 位成员</span> · 点名牌或小人查看详情</p></div><p class="connection" id="connection" role="status" aria-live="polite">正在读取 GitHub 状态…</p></header>
+  <header class="masthead"><div><h1>办公室实时状态</h1><p class="subtitle"><span id="peopleCount">28 位成员</span> · 点名牌或小人查看详情</p></div><p class="connection" id="connection" role="status" aria-live="polite">正在读取 GitHub 状态…</p></header>
   <div class="overview">
   <div class="summary" aria-label="部门状态总数" aria-live="polite">
     <div class="summary-badge busy">在忙 <strong id="busyCount">0</strong></div>
     <div class="summary-badge idle">空闲 <strong id="idleCount">0</strong></div>
     <div class="summary-badge waiting">等你 <strong id="waitingCount">0</strong></div>
-    <div class="summary-badge unknown">不确定 <strong id="unknownCount">29</strong></div>
+    <div class="summary-badge unknown">不确定 <strong id="unknownCount">28</strong></div>
   </div>
   <div class="view-switch" role="group" aria-label="选择视图">
     <button id="officeView" type="button" aria-pressed="true" aria-controls="officePanel">办公室</button>
@@ -317,7 +317,7 @@ function fillDetail(){const p=people.find(p=>p.id===selected);if(!p)return;
  const evidenceNames=['待确认清单.md','Job承办表.md','summary.md','log.md','codex调用记录.md'];
  const evidence=p.evidence.filter(e=>evidenceNames.includes(e));$('detailEvidence').textContent=evidence.length?evidence.join('、'):'暂无依据文件';
  $('lastLabel').hidden=$('detailLast').hidden=!p.lastJob;
- const lastJobs=jobIds(p.lastJob?.title?.split('、'));const lastStatus=['待核实','已暂停','已取消','草稿待发','已收口','未收口'].includes(p.lastJob?.status)?p.lastJob.status:'';
+ const lastJobs=jobIds(typeof p.lastJob?.title==='string'?p.lastJob.title.split('、'):[]);const lastStatus=['待核实','已暂停','已取消','草稿待发','已收口','未收口'].includes(p.lastJob?.status)?p.lastJob.status:'';
  $('detailLast').textContent=p.lastJob?(lastJobs.join('、')||'内部事项')+' '+lastStatus:'';
  const pc=$('portrait').getContext('2d');pc.clearRect(0,0,16,24);spriteOn(pc,0,0,p,0,'idle');
 }
@@ -352,8 +352,8 @@ async function requestState(){
   if(response.status===304){if(!data)throw Error('没有旧数据');return null}
   if(response.status!==200)throw Error('读取失败');
   const next=await response.json();
-  if(!Array.isArray(next.departments)||next.departments.length!==28||!next.sources||!next.loop||typeof next.generatedAt!=='string'||!Number.isFinite(Date.parse(next.generatedAt))||!Number.isFinite(next.waitingTotal))throw Error('格式不符');
-  for(const p of next.departments){if(!roster.some(r=>r.id===p.id&&r.name===p.name&&r.zone===p.zone)||!stateNames[p.state]||!Array.isArray(p.jobs)||!Array.isArray(p.evidence)||typeof p.reason!=='string')throw Error('格式不符')}
+  if(!Array.isArray(next.departments)||next.departments.length!==28||!next.sources||!next.loop||typeof next.generatedAt!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/.test(next.generatedAt)||!Number.isFinite(Date.parse(next.generatedAt))||!Number.isFinite(next.waitingTotal))throw Error('格式不符');
+  for(const p of next.departments){if(!roster.some(r=>r.id===p.id&&r.name===p.name&&r.zone===p.zone)||!Object.hasOwn(stateNames,p.state)||!Array.isArray(p.jobs)||!Array.isArray(p.evidence)||typeof p.reason!=='string')throw Error('格式不符')}
   if(new Set(next.departments.map(p=>p.id)).size!==28)throw Error('格式不符');
   etag=response.headers.get('ETag');
   return next;
