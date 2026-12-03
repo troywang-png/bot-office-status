@@ -121,16 +121,18 @@
       "zone": "办公室区"
     },
     {
-      "evidence": [],
+      "evidence": [
+        "codex调用记录.md"
+      ],
       "id": "dept-09",
       "jobs": [],
       "lastJob": null,
       "name": "办公室部门二",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "办二",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "idle",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -401,31 +403,31 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T02:49:57+11:00",
+  "generatedAt": "2026-12-04T02:51:02+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 41,
-    "light": "yellow",
-    "text": "心跳旧了"
+    "heartbeatAgeMin": 0,
+    "light": "green",
+    "text": "正常"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-04T01:38:01+11:00",
+      "modifiedAt": "2026-12-04T02:50:28+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-04T01:20:13+11:00",
+      "modifiedAt": "2026-12-04T02:50:28+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-04T00:55:58+11:00",
+      "modifiedAt": "2026-12-04T02:50:07+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T02:09:00+11:00",
+      "modifiedAt": "2026-12-04T02:50:14+11:00",
       "name": "summary.md",
       "status": "ok"
     },
