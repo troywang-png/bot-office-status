@@ -1,50 +1,36 @@
 {
   "addresses": {
-    "JB08937": "23 Thomas St, Clayton",
     "JB09209": "118 Doncaster Rd, Balwyn North",
-    "JB09269": "8 Michellan Ct, Donvale",
-    "JB09373": "19 Triton Dr",
-    "JB09414": "7 Glengarry Ave, Burwood",
     "JB09416": "10/108 Bourke St, Melbourne",
-    "JB09421": "912 Burke Rd, Deepdene",
     "JB09425": "365 Lonsdale St, Melbourne",
-    "JB09426": "29 James St, Clayton South",
     "JB09427": "247 Oban Rd, Ringwood North"
   },
   "departments": [
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-01",
-      "jobs": [
-        "JB09209"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "今天首次接的事项尚未收口。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "报一",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "报价区"
     },
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-02",
-      "jobs": [
-        "JB09425"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "报价部门二",
-      "reason": "今天首次接的事项尚未收口。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "报二",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "报价区"
     },
@@ -53,66 +39,59 @@
         "Job承办表.md"
       ],
       "id": "dept-03",
-      "jobs": [
-        "JB09427"
-      ],
-      "lastJob": null,
+      "jobs": [],
+      "lastJob": {
+        "status": "已收口",
+        "title": "JB09427"
+      },
       "name": "报价部门三",
-      "reason": "今天首次接的事项尚未收口。",
+      "reason": "承办事项已收口，没有近期活动证据。",
       "shortName": "报三",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "报价区"
     },
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-04",
-      "jobs": [
-        "JB09414"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "报价部门四",
-      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "报四",
       "sinceMinutes": null,
       "standby": false,
-      "state": "unknown",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "报价区"
     },
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-05",
       "jobs": [],
       "lastJob": null,
       "name": "报价部门五",
-      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "报五",
       "sinceMinutes": null,
       "standby": false,
-      "state": "unknown",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "报价区"
     },
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-06",
       "jobs": [],
       "lastJob": null,
       "name": "报价部门六",
-      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "报六",
       "sinceMinutes": null,
       "standby": false,
-      "state": "unknown",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "报价区"
     },
@@ -195,21 +174,16 @@
       "zone": "办公室区"
     },
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-12",
-      "jobs": [
-        "JB08937",
-        "JB09426"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "办公室部门五",
-      "reason": "仍有未收口事项，但不是今天接的，也没有近期活动证据。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "办五",
       "sinceMinutes": null,
       "standby": false,
-      "state": "unknown",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -246,22 +220,16 @@
       "zone": "办公室区"
     },
     {
-      "evidence": [
-        "Job承办表.md",
-        "log.md"
-      ],
+      "evidence": [],
       "id": "dept-15",
-      "jobs": [
-        "JB09209",
-        "JB09269"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "办公室部门八",
-      "reason": "今天首次接的事项尚未收口；近 45 分钟有交接记录。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "办八",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -350,18 +318,16 @@
       "zone": "审核区"
     },
     {
-      "evidence": [
-        "log.md"
-      ],
+      "evidence": [],
       "id": "dept-22",
       "jobs": [],
       "lastJob": null,
       "name": "技术部门",
-      "reason": "近 45 分钟有交接记录。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "技一",
       "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "技术区"
     },
@@ -401,38 +367,30 @@
       "zone": "技术区"
     },
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-25",
-      "jobs": [
-        "JB09421"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "技术部门四",
-      "reason": "今天首次接的事项尚未收口。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "技四",
       "sinceMinutes": null,
       "standby": true,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "技术区"
     },
     {
-      "evidence": [
-        "Job承办表.md"
-      ],
+      "evidence": [],
       "id": "dept-26",
-      "jobs": [
-        "JB09373"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "技术部门五",
-      "reason": "今天首次接的事项尚未收口。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "技五",
       "sinceMinutes": null,
       "standby": true,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "技术区"
     },
@@ -467,7 +425,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T21:43:52+11:00",
+  "generatedAt": "2026-12-03T21:44:57+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -476,7 +434,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T21:34:59+11:00",
+      "modifiedAt": "2026-12-03T21:44:41+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -486,12 +444,12 @@
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-03T21:30:19+11:00",
+      "modifiedAt": "2026-12-03T21:44:41+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T21:43:41+11:00",
+      "modifiedAt": "2026-12-03T21:44:43+11:00",
       "name": "summary.md",
       "status": "ok"
     },
