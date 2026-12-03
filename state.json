@@ -44,9 +44,9 @@
       ],
       "lastJob": null,
       "name": "报价部门二",
-      "reason": "有 1 项等你确认；最早一项已等 287 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 288 分钟。",
       "shortName": "报二",
-      "sinceMinutes": 287,
+      "sinceMinutes": 288,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -459,9 +459,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 373 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 374 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 373,
+      "sinceMinutes": 374,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -482,7 +482,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T19:33:54+11:00",
+  "generatedAt": "2026-12-03T19:34:59+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -506,12 +506,12 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T19:33:45+11:00",
+      "modifiedAt": "2026-12-03T19:34:47+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-03T18:20:37+11:00",
+      "modifiedAt": "2026-12-03T19:34:41+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
