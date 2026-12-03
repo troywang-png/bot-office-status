@@ -1,19 +1,24 @@
 {
   "addresses": {
+    "JB09356": "36 Gerald St, Murrumbeena",
     "JB09427": "247 Oban Rd, Ringwood North"
   },
   "departments": [
     {
-      "evidence": [],
+      "evidence": [
+        "codex调用记录.md"
+      ],
       "id": "dept-01",
-      "jobs": [],
+      "jobs": [
+        "JB09356"
+      ],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "报一",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "idle",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "报价区"
     },
@@ -370,7 +375,7 @@
       "name": "技术部门五",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技五",
-      "sinceMinutes": 14,
+      "sinceMinutes": 15,
       "standby": true,
       "state": "busy",
       "waitingCount": 0,
@@ -407,31 +412,31 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-03T22:02:14+11:00",
+  "generatedAt": "2026-12-03T22:03:19+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 0,
+    "heartbeatAgeMin": 1,
     "light": "green",
     "text": "正常"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-03T21:59:28+11:00",
+      "modifiedAt": "2026-12-03T22:03:07+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-03T21:52:34+11:00",
+      "modifiedAt": "2026-12-03T22:03:15+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-03T21:57:42+11:00",
+      "modifiedAt": "2026-12-03T22:03:15+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-03T22:01:19+11:00",
+      "modifiedAt": "2026-12-03T22:02:21+11:00",
       "name": "summary.md",
       "status": "ok"
     },
