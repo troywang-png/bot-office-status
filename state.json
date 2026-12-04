@@ -119,9 +119,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门一",
-      "reason": "有 1 项等你确认；最早一项已等 230 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 232 分钟。",
       "shortName": "办一",
-      "sinceMinutes": 230,
+      "sinceMinutes": 232,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -137,7 +137,7 @@
       "name": "办公室部门二",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "办二",
-      "sinceMinutes": 915,
+      "sinceMinutes": 916,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -167,9 +167,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门四",
-      "reason": "有 1 项等你确认；最早一项已等 16 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 0 分钟。",
       "shortName": "办四",
-      "sinceMinutes": 16,
+      "sinceMinutes": 0,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -185,12 +185,12 @@
       ],
       "lastJob": null,
       "name": "办公室部门五",
-      "reason": "近 3 小时有进行中的调用。",
+      "reason": "有 1 项等你确认；最早一项已等 0 分钟。",
       "shortName": "办五",
-      "sinceMinutes": 4,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "busy",
-      "waitingCount": 0,
+      "state": "waiting",
+      "waitingCount": 1,
       "zone": "办公室区"
     },
     {
@@ -329,7 +329,7 @@
       "name": "技术部门",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技一",
-      "sinceMinutes": 105,
+      "sinceMinutes": 106,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -403,9 +403,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 54 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 55 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 54,
+      "sinceMinutes": 55,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -430,7 +430,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T18:06:16+11:00",
+  "generatedAt": "2026-12-04T18:07:21+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -439,30 +439,30 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-04T18:04:01+11:00",
+      "modifiedAt": "2026-12-04T18:06:53+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-04T18:05:50+11:00",
+      "modifiedAt": "2026-12-04T18:06:53+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-04T17:52:45+11:00",
+      "modifiedAt": "2026-12-04T18:06:53+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T18:05:35+11:00",
+      "modifiedAt": "2026-12-04T18:06:37+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-04T18:05:09+11:00",
+      "modifiedAt": "2026-12-04T18:07:20+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
   },
-  "waitingTotal": 3
+  "waitingTotal": 4
 }
