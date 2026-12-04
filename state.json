@@ -7,16 +7,20 @@
   },
   "departments": [
     {
-      "evidence": [],
+      "evidence": [
+        "codex调用记录.md"
+      ],
       "id": "dept-01",
-      "jobs": [],
+      "jobs": [
+        "JB09428"
+      ],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "报一",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "idle",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "报价区"
     },
@@ -119,9 +123,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门一",
-      "reason": "有 1 项等你确认；最早一项已等 232 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 233 分钟。",
       "shortName": "办一",
-      "sinceMinutes": 232,
+      "sinceMinutes": 233,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -137,7 +141,7 @@
       "name": "办公室部门二",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "办二",
-      "sinceMinutes": 916,
+      "sinceMinutes": 917,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -167,9 +171,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门四",
-      "reason": "有 1 项等你确认；最早一项已等 0 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1 分钟。",
       "shortName": "办四",
-      "sinceMinutes": 0,
+      "sinceMinutes": 1,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -185,9 +189,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门五",
-      "reason": "有 1 项等你确认；最早一项已等 0 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1 分钟。",
       "shortName": "办五",
-      "sinceMinutes": 0,
+      "sinceMinutes": 1,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -329,7 +333,7 @@
       "name": "技术部门",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技一",
-      "sinceMinutes": 106,
+      "sinceMinutes": 107,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -403,9 +407,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 55 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 56 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 55,
+      "sinceMinutes": 56,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -430,7 +434,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T18:07:21+11:00",
+  "generatedAt": "2026-12-04T18:08:25+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -439,7 +443,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-04T18:06:53+11:00",
+      "modifiedAt": "2026-12-04T18:07:51+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -454,12 +458,12 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T18:06:37+11:00",
+      "modifiedAt": "2026-12-04T18:07:40+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-04T18:07:20+11:00",
+      "modifiedAt": "2026-12-04T18:07:40+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
