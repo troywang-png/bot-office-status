@@ -1,5 +1,6 @@
 {
   "addresses": {
+    "JB07806": "164 Wattle Valley Rd, Camberwell",
     "JB08298": "8 Bon Vue Rd, Balwyn North",
     "JB09427": "247 Oban Rd, Ringwood North"
   },
@@ -117,9 +118,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门一",
-      "reason": "有 1 项等你确认；最早一项已等 262 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 263 分钟。",
       "shortName": "办一",
-      "sinceMinutes": 262,
+      "sinceMinutes": 263,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -135,23 +136,27 @@
       "name": "办公室部门二",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "办二",
-      "sinceMinutes": 947,
+      "sinceMinutes": 948,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "办公室区"
     },
     {
-      "evidence": [],
+      "evidence": [
+        "codex调用记录.md"
+      ],
       "id": "dept-10",
-      "jobs": [],
+      "jobs": [
+        "JB07806"
+      ],
       "lastJob": null,
       "name": "办公室部门三",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "办三",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "idle",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -319,7 +324,7 @@
       "name": "技术部门",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技一",
-      "sinceMinutes": 137,
+      "sinceMinutes": 138,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -389,9 +394,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 85 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 86 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 85,
+      "sinceMinutes": 86,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -414,21 +419,21 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T18:37:54+11:00",
+  "generatedAt": "2026-12-04T18:38:59+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 5,
+    "heartbeatAgeMin": 0,
     "light": "green",
     "text": "正常"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-04T18:26:14+11:00",
+      "modifiedAt": "2026-12-04T18:38:02+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-04T18:25:37+11:00",
+      "modifiedAt": "2026-12-04T18:38:02+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -438,7 +443,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T18:32:45+11:00",
+      "modifiedAt": "2026-12-04T18:38:33+11:00",
       "name": "summary.md",
       "status": "ok"
     },
