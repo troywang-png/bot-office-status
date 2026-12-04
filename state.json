@@ -2,25 +2,20 @@
   "addresses": {
     "JB08298": "8 Bon Vue Rd, Balwyn North",
     "JB08432": "298-300 Highbury Rd, Mount Waverley",
-    "JB09427": "247 Oban Rd, Ringwood North",
-    "JB09428": "20 Harker St, Alphington"
+    "JB09427": "247 Oban Rd, Ringwood North"
   },
   "departments": [
     {
-      "evidence": [
-        "codex调用记录.md"
-      ],
+      "evidence": [],
       "id": "dept-01",
-      "jobs": [
-        "JB09428"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "近 3 小时有进行中的调用。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "报一",
-      "sinceMinutes": 19,
+      "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "报价区"
     },
@@ -123,9 +118,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门一",
-      "reason": "有 1 项等你确认；最早一项已等 146 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 147 分钟。",
       "shortName": "办一",
-      "sinceMinutes": 146,
+      "sinceMinutes": 147,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -141,7 +136,7 @@
       "name": "办公室部门二",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "办二",
-      "sinceMinutes": 831,
+      "sinceMinutes": 832,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -325,7 +320,7 @@
       "name": "技术部门",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技一",
-      "sinceMinutes": 20,
+      "sinceMinutes": 21,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -355,7 +350,7 @@
       "name": "技术部门三",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技三",
-      "sinceMinutes": 2,
+      "sinceMinutes": 3,
       "standby": true,
       "state": "busy",
       "waitingCount": 0,
@@ -401,7 +396,7 @@
       "name": "技术部门六",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技六",
-      "sinceMinutes": 0,
+      "sinceMinutes": 1,
       "standby": true,
       "state": "busy",
       "waitingCount": 0,
@@ -424,16 +419,16 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T16:41:33+11:00",
+  "generatedAt": "2026-12-04T16:42:37+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 287,
+    "heartbeatAgeMin": 288,
     "light": "yellow",
     "text": "心跳旧了"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-04T16:41:31+11:00",
+      "modifiedAt": "2026-12-04T16:42:35+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
