@@ -117,9 +117,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门一",
-      "reason": "有 1 项等你确认；最早一项已等 353 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 354 分钟。",
       "shortName": "办一",
-      "sinceMinutes": 353,
+      "sinceMinutes": 354,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -135,7 +135,7 @@
       "name": "办公室部门二",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "办二",
-      "sinceMinutes": 1038,
+      "sinceMinutes": 1039,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -319,7 +319,7 @@
       "name": "技术部门",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技一",
-      "sinceMinutes": 227,
+      "sinceMinutes": 228,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -389,9 +389,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 176 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 177 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 176,
+      "sinceMinutes": 177,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -412,7 +412,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T20:08:43+11:00",
+  "generatedAt": "2026-12-04T20:09:48+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -436,7 +436,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T20:08:30+11:00",
+      "modifiedAt": "2026-12-04T20:09:32+11:00",
       "name": "summary.md",
       "status": "ok"
     },
