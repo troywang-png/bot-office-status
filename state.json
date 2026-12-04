@@ -119,9 +119,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门一",
-      "reason": "有 1 项等你确认；最早一项已等 248 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 249 分钟。",
       "shortName": "办一",
-      "sinceMinutes": 248,
+      "sinceMinutes": 249,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -137,7 +137,7 @@
       "name": "办公室部门二",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "办二",
-      "sinceMinutes": 933,
+      "sinceMinutes": 934,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -167,12 +167,12 @@
       ],
       "lastJob": null,
       "name": "办公室部门四",
-      "reason": "有 1 项等你确认；最早一项已等 16 分钟。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "办四",
-      "sinceMinutes": 16,
+      "sinceMinutes": 1,
       "standby": false,
-      "state": "waiting",
-      "waitingCount": 1,
+      "state": "busy",
+      "waitingCount": 0,
       "zone": "办公室区"
     },
     {
@@ -187,7 +187,7 @@
       "name": "办公室部门五",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "办五",
-      "sinceMinutes": 0,
+      "sinceMinutes": 1,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -329,7 +329,7 @@
       "name": "技术部门",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技一",
-      "sinceMinutes": 122,
+      "sinceMinutes": 123,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -403,9 +403,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 71 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 72 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 71,
+      "sinceMinutes": 72,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -430,7 +430,7 @@
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-04T18:23:34+11:00",
+  "generatedAt": "2026-12-04T18:24:39+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -439,7 +439,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-04T18:23:04+11:00",
+      "modifiedAt": "2026-12-04T18:23:36+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -454,7 +454,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-04T18:23:23+11:00",
+      "modifiedAt": "2026-12-04T18:24:25+11:00",
       "name": "summary.md",
       "status": "ok"
     },
@@ -464,5 +464,5 @@
       "status": "ok"
     }
   },
-  "waitingTotal": 3
+  "waitingTotal": 2
 }
