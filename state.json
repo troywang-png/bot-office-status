@@ -57,7 +57,7 @@
       "name": "办公室部门 1 号",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "办1",
-      "sinceMinutes": 605,
+      "sinceMinutes": 606,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -150,16 +150,18 @@
       "zone": "技术区"
     },
     {
-      "evidence": [],
+      "evidence": [
+        "codex调用记录.md"
+      ],
       "id": "dept-11",
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 2 号",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "技2",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "idle",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "技术区"
     },
@@ -173,7 +175,7 @@
       "name": "技术部门 3 号",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技3",
-      "sinceMinutes": 17,
+      "sinceMinutes": 18,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -189,14 +191,14 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 2415,
+      "sinceMinutes": 2417,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-07T08:52:53+11:00",
+  "generatedAt": "2026-12-07T08:53:58+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -205,22 +207,22 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-07T08:51:38+11:00",
+      "modifiedAt": "2026-12-07T08:53:16+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-07T08:43:16+11:00",
+      "modifiedAt": "2026-12-07T08:53:16+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-07T08:43:16+11:00",
+      "modifiedAt": "2026-12-07T08:53:16+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-07T08:52:27+11:00",
+      "modifiedAt": "2026-12-07T08:53:30+11:00",
       "name": "summary.md",
       "status": "ok"
     },
