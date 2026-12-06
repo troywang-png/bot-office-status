@@ -16,9 +16,9 @@
       ],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "有 1 项等你确认；最早一项已等 2141 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 2142 分钟。",
       "shortName": "报一",
-      "sinceMinutes": 2141,
+      "sinceMinutes": 2142,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -123,9 +123,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门一",
-      "reason": "有 1 项等你确认；最早一项已等 2763 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 2764 分钟。",
       "shortName": "办一",
-      "sinceMinutes": 2763,
+      "sinceMinutes": 2764,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -141,12 +141,12 @@
       ],
       "lastJob": null,
       "name": "办公室部门二",
-      "reason": "近 3 小时有进行中的调用。",
+      "reason": "有 1 项等你确认；最早一项已等 0 分钟。",
       "shortName": "办二",
-      "sinceMinutes": 4,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "busy",
-      "waitingCount": 0,
+      "state": "waiting",
+      "waitingCount": 1,
       "zone": "办公室区"
     },
     {
@@ -327,7 +327,7 @@
       "name": "技术部门",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "技一",
-      "sinceMinutes": 186,
+      "sinceMinutes": 187,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -357,7 +357,7 @@
       "name": "技术部门三",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "技三",
-      "sinceMinutes": 1306,
+      "sinceMinutes": 1308,
       "standby": true,
       "state": "unknown",
       "waitingCount": 0,
@@ -399,9 +399,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 2586 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 2587 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 2586,
+      "sinceMinutes": 2587,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -415,16 +415,16 @@
       "jobs": [],
       "lastJob": null,
       "name": "新秘书",
-      "reason": "部分状态来源不可用，暂时拿不准。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "秘书",
-      "sinceMinutes": 1182,
+      "sinceMinutes": 1183,
       "standby": false,
-      "state": "unknown",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-06T12:18:55+11:00",
+  "generatedAt": "2026-12-06T12:19:59+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -433,12 +433,12 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-06T12:17:32+11:00",
+      "modifiedAt": "2026-12-06T12:19:42+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-05T16:59:04+11:00",
+      "modifiedAt": "2026-12-06T12:19:42+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -448,15 +448,15 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-06T12:18:12+11:00",
+      "modifiedAt": "2026-12-06T12:19:15+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-06T12:14:04+11:00",
+      "modifiedAt": "2026-12-06T12:19:57+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
   },
-  "waitingTotal": 3
+  "waitingTotal": 4
 }
