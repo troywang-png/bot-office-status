@@ -1,7 +1,6 @@
 {
   "addresses": {
     "JB08298": "8 Bon Vue Rd, Balwyn North",
-    "JB09295": "6 Donna Buang St",
     "JB09338": "6 Fairway Rd, Doncaster"
   },
   "departments": [
@@ -13,9 +12,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "有 1 项等你确认；最早一项已等 2560 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 2561 分钟。",
       "shortName": "报一",
-      "sinceMinutes": 2560,
+      "sinceMinutes": 2561,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -101,9 +100,9 @@
       ],
       "lastJob": null,
       "name": "报价部门七",
-      "reason": "有 1 项等你确认；最早一项已等 330 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 331 分钟。",
       "shortName": "报七",
-      "sinceMinutes": 330,
+      "sinceMinutes": 331,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -119,9 +118,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门一",
-      "reason": "有 1 项等你确认；最早一项已等 3182 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 3183 分钟。",
       "shortName": "办一",
-      "sinceMinutes": 3182,
+      "sinceMinutes": 3183,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -319,7 +318,7 @@
       "name": "技术部门",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "技一",
-      "sinceMinutes": 605,
+      "sinceMinutes": 606,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -349,7 +348,7 @@
       "name": "技术部门三",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "技三",
-      "sinceMinutes": 1726,
+      "sinceMinutes": 1727,
       "standby": true,
       "state": "unknown",
       "waitingCount": 0,
@@ -391,29 +390,25 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 3006 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 3007 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 3006,
+      "sinceMinutes": 3007,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
       "zone": "技术区"
     },
     {
-      "evidence": [
-        "codex调用记录.md"
-      ],
+      "evidence": [],
       "id": "dept-28",
-      "jobs": [
-        "JB09295"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "报价部门 1 号",
-      "reason": "近 3 小时有进行中的调用。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "报1",
-      "sinceMinutes": 4,
+      "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "报价区"
     },
@@ -581,14 +576,14 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 1601,
+      "sinceMinutes": 1602,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-06T19:18:13+11:00",
+  "generatedAt": "2026-12-06T19:19:18+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -597,12 +592,12 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-06T19:14:48+11:00",
+      "modifiedAt": "2026-12-06T19:18:53+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-06T19:13:20+11:00",
+      "modifiedAt": "2026-12-06T19:19:00+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -612,7 +607,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-06T19:17:31+11:00",
+      "modifiedAt": "2026-12-06T19:18:33+11:00",
       "name": "summary.md",
       "status": "ok"
     },
