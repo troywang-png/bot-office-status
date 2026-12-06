@@ -75,10 +75,14 @@ const colors={waiting:'#ffe27c',busy:'#87e8b6',idle:'#d0dae7',unknown:'#d5cce5'}
 const zones=['报价区','办公室区','审核区','技术区','中央前台'];
 const roster=[];for(const [name,zone,suffixes,short] of [
 ['报价部门','报价区',['','二','三','四','五','六','七'],'报'],['办公室部门','办公室区',[...'一二三四五六七八'],'办'],
-['审核部门','审核区',['','二','三','四','五','六'],'审'],['技术部门','技术区',['','二','三','四','五','六'],'技'],['新秘书','中央前台',[''],'秘书']]){
+['审核部门','审核区',['','二','三','四','五','六'],'审'],['技术部门','技术区',['','二','三','四','五','六'],'技']]){
  suffixes.forEach((suffix,i)=>roster.push({id:`dept-${String(roster.length+1).padStart(2,'0')}`,name:name+suffix,zone,
  shortName:short==='秘书'?short:short+'一二三四五六七八'[i],standby:zone==='技术区'&&i>0,state:'unknown',jobs:[],waitingCount:0,sinceMinutes:null,reason:'正在读取状态。',evidence:[]}));
 }
+for(const [name,zone,short] of [['报价部门','报价区','报'],['办公室部门','办公室区','办'],['审核部门','审核区','审'],['技术部门','技术区','技']]){
+ [1,2,3].forEach(n=>roster.push({id:`dept-${String(roster.length+1).padStart(2,'0')}`,name:`${name} ${n} 号`,zone,shortName:short+n,standby:false,state:'unknown',jobs:[],waitingCount:0,sinceMinutes:null,reason:'正在读取状态。',evidence:[]}));
+}
+roster.push({id:`dept-${String(roster.length+1).padStart(2,'0')}`,name:'新秘书',zone:'中央前台',shortName:'秘书',standby:false,state:'unknown',jobs:[],waitingCount:0,sinceMinutes:null,reason:'正在读取状态。',evidence:[]});
 let data=null,people=roster.map((p,i)=>({...p,index:i,spark:0})),selected=null,lastFocus=null;
 let disconnected=false,timer=null,fetching=false,time=0,firstLoad=true;
 const palettes=[['#ed72c9','#ffc2ed','#51e4e5'],['#50c8d5','#a2f6f4','#f580ce'],['#c5cfe1','#ffffff','#9a91ff'],['#a285ec','#dac0ff','#5fe7dc'],['#e9a35e','#ffe0a1','#ef7dce'],['#80d6b4','#bfffda','#b09bff'],['#719fe4','#b5d9ff','#55e7e3'],['#e87996','#ffb3c2','#97b8ff']];
@@ -243,7 +247,8 @@ function renderNameplates(){
  const height=b=>(b.offsetHeight||108)/scale;
  const seats=buttons.filter(b=>b.dataset.departmentId!==people.find(p=>p.zone==='中央前台')?.id);
  rowStep=Math.max(180,...seats.map(b=>height(b)+60));
- const zoneHeight=rowStep*2+70;
+ const zoneRows=Math.max(1,...officeZones.map(z=>Math.ceil(people.filter(p=>p.zone===z.name).length/4)));
+ const zoneHeight=rowStep*zoneRows+70;
  const front=buttons.find(b=>b.dataset.departmentId===people.find(p=>p.zone==='中央前台')?.id);
  const aisle=Math.max(114,(front?height(front):0)+40);
  officeZones.forEach((z,i)=>{z.y=i<2?76:76+zoneHeight+aisle;z.h=zoneHeight});
@@ -394,9 +399,9 @@ async function requestState(){
   const response=await fetch(STATE_URL+'?t='+Date.now(),{cache:'no-store',signal:controller.signal});
   if(response.status!==200)throw Error('读取失败');
   const next=await response.json();
-  if(!Array.isArray(next.departments)||next.departments.length!==28||!next.sources||!next.loop||typeof next.generatedAt!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/.test(next.generatedAt)||!Number.isFinite(Date.parse(next.generatedAt))||!Number.isFinite(next.waitingTotal))throw Error('格式不符');
+  if(!Array.isArray(next.departments)||next.departments.length!==40||!next.sources||!next.loop||typeof next.generatedAt!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/.test(next.generatedAt)||!Number.isFinite(Date.parse(next.generatedAt))||!Number.isFinite(next.waitingTotal))throw Error('格式不符');
   for(const p of next.departments){if(!roster.some(r=>r.id===p.id&&r.name===p.name&&r.zone===p.zone)||!Object.hasOwn(stateNames,p.state)||!Array.isArray(p.jobs)||!Array.isArray(p.evidence)||typeof p.reason!=='string')throw Error('格式不符')}
-  if(new Set(next.departments.map(p=>p.id)).size!==28)throw Error('格式不符');
+  if(new Set(next.departments.map(p=>p.id)).size!==40)throw Error('格式不符');
   return next;
  }finally{clearTimeout(timeout)}
 }
