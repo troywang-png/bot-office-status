@@ -57,7 +57,7 @@
       "name": "办公室部门 1 号",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "办1",
-      "sinceMinutes": 593,
+      "sinceMinutes": 594,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -143,7 +143,7 @@
       "name": "技术部门 1 号",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技1",
-      "sinceMinutes": 5,
+      "sinceMinutes": 6,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -159,7 +159,7 @@
       "name": "技术部门 2 号",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技2",
-      "sinceMinutes": 5,
+      "sinceMinutes": 6,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -175,7 +175,7 @@
       "name": "技术部门 3 号",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技3",
-      "sinceMinutes": 5,
+      "sinceMinutes": 6,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -191,14 +191,14 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 2404,
+      "sinceMinutes": 2405,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-07T08:41:06+11:00",
+  "generatedAt": "2026-12-07T08:42:11+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -212,17 +212,17 @@
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-07T08:40:48+11:00",
+      "modifiedAt": "2026-12-07T08:41:37+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-07T08:35:31+11:00",
+      "modifiedAt": "2026-12-07T08:41:37+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-07T08:40:24+11:00",
+      "modifiedAt": "2026-12-07T08:41:27+11:00",
       "name": "summary.md",
       "status": "ok"
     },
