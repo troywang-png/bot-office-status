@@ -12,9 +12,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "报价部门",
-      "reason": "有 1 项等你确认；最早一项已等 2411 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 2412 分钟。",
       "shortName": "报一",
-      "sinceMinutes": 2411,
+      "sinceMinutes": 2412,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -100,9 +100,9 @@
       ],
       "lastJob": null,
       "name": "报价部门七",
-      "reason": "有 1 项等你确认；最早一项已等 181 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 182 分钟。",
       "shortName": "报七",
-      "sinceMinutes": 181,
+      "sinceMinutes": 182,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -118,9 +118,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门一",
-      "reason": "有 1 项等你确认；最早一项已等 3033 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 3034 分钟。",
       "shortName": "办一",
-      "sinceMinutes": 3033,
+      "sinceMinutes": 3034,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -318,7 +318,7 @@
       "name": "技术部门",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "技一",
-      "sinceMinutes": 456,
+      "sinceMinutes": 457,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -348,7 +348,7 @@
       "name": "技术部门三",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "技三",
-      "sinceMinutes": 1577,
+      "sinceMinutes": 1578,
       "standby": true,
       "state": "unknown",
       "waitingCount": 0,
@@ -390,9 +390,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门六",
-      "reason": "有 1 项等你确认；最早一项已等 2857 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 2858 分钟。",
       "shortName": "技六",
-      "sinceMinutes": 2857,
+      "sinceMinutes": 2858,
       "standby": true,
       "state": "waiting",
       "waitingCount": 1,
@@ -576,19 +576,19 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 1452,
+      "sinceMinutes": 1453,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-06T16:49:11+11:00",
+  "generatedAt": "2026-12-06T16:50:15+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 75,
-    "light": "yellow",
-    "text": "心跳旧了"
+    "heartbeatAgeMin": 0,
+    "light": "green",
+    "text": "正常"
   },
   "sources": {
     "codex": {
@@ -607,12 +607,12 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-06T15:33:52+11:00",
+      "modifiedAt": "2026-12-06T16:49:31+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-06T15:30:04+11:00",
+      "modifiedAt": "2026-12-06T16:49:44+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
