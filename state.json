@@ -151,7 +151,7 @@
       "name": "技术部门 2 号",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技2",
-      "sinceMinutes": 10,
+      "sinceMinutes": 0,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -181,23 +181,23 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 2450,
+      "sinceMinutes": 2451,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-07T09:27:23+11:00",
+  "generatedAt": "2026-12-07T09:28:28+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 5,
+    "heartbeatAgeMin": 0,
     "light": "green",
     "text": "正常"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-07T09:17:03+11:00",
+      "modifiedAt": "2026-12-07T09:28:14+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -212,7 +212,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-07T09:23:55+11:00",
+      "modifiedAt": "2026-12-07T09:27:47+11:00",
       "name": "summary.md",
       "status": "ok"
     },
