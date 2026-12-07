@@ -181,14 +181,14 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 2684,
+      "sinceMinutes": 2686,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-07T13:21:53+11:00",
+  "generatedAt": "2026-12-07T13:22:57+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 1,
@@ -212,7 +212,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-07T13:20:53+11:00",
+      "modifiedAt": "2026-12-07T13:21:55+11:00",
       "name": "summary.md",
       "status": "ok"
     },
