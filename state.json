@@ -1,5 +1,6 @@
 {
   "addresses": {
+    "JB07990": "2 Wheeler Ct, Wheelers Hill",
     "JB09356": "36 Gerald St, Murrumbeena"
   },
   "departments": [
@@ -13,9 +14,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 163 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 164 分钟。",
       "shortName": "报1",
-      "sinceMinutes": 163,
+      "sinceMinutes": 164,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -43,25 +44,29 @@
       "jobs": [],
       "lastJob": null,
       "name": "报价部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 187 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 188 分钟。",
       "shortName": "报3",
-      "sinceMinutes": 187,
+      "sinceMinutes": 188,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
       "zone": "报价区"
     },
     {
-      "evidence": [],
+      "evidence": [
+        "codex调用记录.md"
+      ],
       "id": "dept-04",
-      "jobs": [],
+      "jobs": [
+        "JB07990"
+      ],
       "lastJob": null,
       "name": "办公室部门 1 号",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "办1",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "idle",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -73,9 +78,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "办公室部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 531 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 532 分钟。",
       "shortName": "办2",
-      "sinceMinutes": 531,
+      "sinceMinutes": 532,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -189,38 +194,38 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 3394,
+      "sinceMinutes": 3395,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-08T01:11:27+11:00",
+  "generatedAt": "2026-12-08T01:12:32+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 62,
-    "light": "yellow",
-    "text": "心跳旧了"
+    "heartbeatAgeMin": 0,
+    "light": "green",
+    "text": "正常"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-07T22:40:28+11:00",
+      "modifiedAt": "2026-12-08T01:12:22+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-07T22:37:45+11:00",
+      "modifiedAt": "2026-12-08T01:11:50+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-07T22:37:45+11:00",
+      "modifiedAt": "2026-12-08T01:11:50+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-08T00:09:15+11:00",
+      "modifiedAt": "2026-12-08T01:11:45+11:00",
       "name": "summary.md",
       "status": "ok"
     },
