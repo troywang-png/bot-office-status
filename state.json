@@ -44,18 +44,16 @@
       "zone": "报价区"
     },
     {
-      "evidence": [
-        "codex调用记录.md"
-      ],
+      "evidence": [],
       "id": "dept-04",
       "jobs": [],
       "lastJob": null,
       "name": "办公室部门 1 号",
-      "reason": "近 3 小时有进行中的调用。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "办1",
-      "sinceMinutes": 5,
+      "sinceMinutes": null,
       "standby": false,
-      "state": "busy",
+      "state": "idle",
       "waitingCount": 0,
       "zone": "办公室区"
     },
@@ -181,14 +179,14 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 2681,
+      "sinceMinutes": 2682,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-07T13:18:40+11:00",
+  "generatedAt": "2026-12-07T13:19:44+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -197,12 +195,12 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-07T13:14:39+11:00",
+      "modifiedAt": "2026-12-07T13:19:21+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-07T13:14:31+11:00",
+      "modifiedAt": "2026-12-07T13:19:18+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -212,7 +210,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-07T13:17:45+11:00",
+      "modifiedAt": "2026-12-07T13:18:47+11:00",
       "name": "summary.md",
       "status": "ok"
     },
