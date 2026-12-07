@@ -56,9 +56,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 7 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 91 分钟。",
       "shortName": "办1",
-      "sinceMinutes": 7,
+      "sinceMinutes": 91,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -74,9 +74,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 18 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 102 分钟。",
       "shortName": "办2",
-      "sinceMinutes": 18,
+      "sinceMinutes": 102,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -190,19 +190,19 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 2756,
+      "sinceMinutes": 2840,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-07T14:33:15+11:00",
+  "generatedAt": "2026-12-07T15:57:04+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 1,
-    "light": "green",
-    "text": "正常"
+    "heartbeatAgeMin": 85,
+    "light": "yellow",
+    "text": "心跳旧了"
   },
   "sources": {
     "codex": {
