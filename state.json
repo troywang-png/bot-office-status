@@ -181,19 +181,19 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 2692,
+      "sinceMinutes": 2720,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-07T13:29:37+11:00",
+  "generatedAt": "2026-12-07T13:56:56+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 0,
-    "light": "green",
-    "text": "正常"
+    "heartbeatAgeMin": 27,
+    "light": "yellow",
+    "text": "心跳旧了"
   },
   "sources": {
     "codex": {
