@@ -179,17 +179,17 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 2667,
+      "sinceMinutes": 2673,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-07T13:04:03+11:00",
+  "generatedAt": "2026-12-07T13:10:38+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 0,
+    "heartbeatAgeMin": 7,
     "light": "green",
     "text": "正常"
   },
