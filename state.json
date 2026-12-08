@@ -2,7 +2,6 @@
   "addresses": {
     "JB08500": "165 Coolart Rd, Hastings",
     "JB09338": "6 Fairway Rd, Doncaster",
-    "JB09356": "36 Gerald St, Murrumbeena",
     "JB09418": "8 Myoora Rd, Toorak"
   },
   "departments": [
@@ -12,16 +11,16 @@
       ],
       "id": "dept-01",
       "jobs": [
-        "JB09356"
+        "JB09413"
       ],
       "lastJob": null,
       "name": "报价部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 1085 分钟。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "报1",
-      "sinceMinutes": 1085,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "waiting",
-      "waitingCount": 1,
+      "state": "busy",
+      "waitingCount": 0,
       "zone": "报价区"
     },
     {
@@ -34,9 +33,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 144 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 145 分钟。",
       "shortName": "报2",
-      "sinceMinutes": 144,
+      "sinceMinutes": 145,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -50,9 +49,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "报价部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 1108 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1109 分钟。",
       "shortName": "报3",
-      "sinceMinutes": 1108,
+      "sinceMinutes": 1109,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -68,9 +67,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 90 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 91 分钟。",
       "shortName": "办1",
-      "sinceMinutes": 90,
+      "sinceMinutes": 91,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -88,7 +87,7 @@
       "name": "办公室部门 2 号",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "办2",
-      "sinceMinutes": 5,
+      "sinceMinutes": 6,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -102,9 +101,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "办公室部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 292 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 293 分钟。",
       "shortName": "办3",
-      "sinceMinutes": 292,
+      "sinceMinutes": 293,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -160,9 +159,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 142 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 143 分钟。",
       "shortName": "技1",
-      "sinceMinutes": 142,
+      "sinceMinutes": 143,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -178,7 +177,7 @@
       "name": "技术部门 2 号",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技2",
-      "sinceMinutes": 109,
+      "sinceMinutes": 110,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -194,7 +193,7 @@
       "name": "技术部门 3 号",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "技3",
-      "sinceMinutes": 26,
+      "sinceMinutes": 27,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -210,14 +209,14 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 4316,
+      "sinceMinutes": 4317,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-08T16:33:07+11:00",
+  "generatedAt": "2026-12-08T16:34:11+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -226,12 +225,12 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-08T16:31:48+11:00",
+      "modifiedAt": "2026-12-08T16:34:09+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-08T16:13:18+11:00",
+      "modifiedAt": "2026-12-08T16:34:09+11:00",
       "name": "log.md",
       "status": "ok"
     },
@@ -241,7 +240,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-08T16:32:13+11:00",
+      "modifiedAt": "2026-12-08T16:33:15+11:00",
       "name": "summary.md",
       "status": "ok"
     },
@@ -251,5 +250,5 @@
       "status": "ok"
     }
   },
-  "waitingTotal": 6
+  "waitingTotal": 5
 }
