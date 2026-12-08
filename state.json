@@ -1,5 +1,7 @@
 {
-  "addresses": {},
+  "addresses": {
+    "JB09338": "6 Fairway Rd, Doncaster"
+  },
   "departments": [
     {
       "evidence": [
@@ -11,25 +13,29 @@
       ],
       "lastJob": null,
       "name": "报价部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 283 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 284 分钟。",
       "shortName": "报1",
-      "sinceMinutes": 283,
+      "sinceMinutes": 284,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
       "zone": "报价区"
     },
     {
-      "evidence": [],
+      "evidence": [
+        "codex调用记录.md"
+      ],
       "id": "dept-02",
-      "jobs": [],
+      "jobs": [
+        "JB09338"
+      ],
       "lastJob": null,
       "name": "报价部门 2 号",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "近 3 小时有进行中的调用。",
       "shortName": "报2",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "idle",
+      "state": "busy",
       "waitingCount": 0,
       "zone": "报价区"
     },
@@ -41,9 +47,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "报价部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 1426 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1427 分钟。",
       "shortName": "报3",
-      "sinceMinutes": 1426,
+      "sinceMinutes": 1427,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -75,7 +81,7 @@
       "name": "办公室部门 2 号",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "办2",
-      "sinceMinutes": 21,
+      "sinceMinutes": 22,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -89,9 +95,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "办公室部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 610 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 611 分钟。",
       "shortName": "办3",
-      "sinceMinutes": 610,
+      "sinceMinutes": 611,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -147,9 +153,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 459 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 460 分钟。",
       "shortName": "技1",
-      "sinceMinutes": 459,
+      "sinceMinutes": 460,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -163,9 +169,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 3 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 4 分钟。",
       "shortName": "技2",
-      "sinceMinutes": 3,
+      "sinceMinutes": 4,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -195,14 +201,14 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 4633,
+      "sinceMinutes": 4634,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-08T21:50:28+11:00",
+  "generatedAt": "2026-12-08T21:51:32+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -211,7 +217,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-08T21:47:16+11:00",
+      "modifiedAt": "2026-12-08T21:51:13+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -226,7 +232,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-08T21:49:39+11:00",
+      "modifiedAt": "2026-12-08T21:50:42+11:00",
       "name": "summary.md",
       "status": "ok"
     },
