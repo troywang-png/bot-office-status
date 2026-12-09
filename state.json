@@ -1,9 +1,9 @@
 {
   "addresses": {
-    "JB07745": "19 Mcclares Rd, Vermont",
-    "JB08500": "165 Coolart Rd, Hastings",
-    "JB09150": "21 Stortford Ave, Ivanhoe",
-    "JB09423": "2/38 Sylvia St, Dandenong North",
+    "JB08116": "35 Dempster Ave, Balwyn North",
+    "JB08633": "19 Packham Cres, Glen Waverley",
+    "JB09161": "10 Milton Pde, Malvern",
+    "JB09407": "21 Dudley St, Brighton",
     "JB09425": "365 Lonsdale St, Melbourne"
   },
   "departments": [
@@ -13,13 +13,13 @@
       ],
       "id": "dept-01",
       "jobs": [
-        "JB07745"
+        "JB09407"
       ],
       "lastJob": null,
       "name": "报价部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 1010 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 527 分钟。",
       "shortName": "报1",
-      "sinceMinutes": 1010,
+      "sinceMinutes": 527,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -35,9 +35,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 139 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 746 分钟。",
       "shortName": "报2",
-      "sinceMinutes": 139,
+      "sinceMinutes": 746,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -49,34 +49,30 @@
       ],
       "id": "dept-03",
       "jobs": [
-        "JB09430"
+        "JB08116"
       ],
       "lastJob": null,
       "name": "报价部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 455 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 630 分钟。",
       "shortName": "报3",
-      "sinceMinutes": 455,
+      "sinceMinutes": 630,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
       "zone": "报价区"
     },
     {
-      "evidence": [
-        "codex调用记录.md"
-      ],
+      "evidence": [],
       "id": "dept-04",
-      "jobs": [
-        "JB09423"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "办公室部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 350 分钟。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "办1",
-      "sinceMinutes": 350,
+      "sinceMinutes": null,
       "standby": false,
-      "state": "waiting",
-      "waitingCount": 1,
+      "state": "idle",
+      "waitingCount": 0,
       "zone": "办公室区"
     },
     {
@@ -85,13 +81,13 @@
       ],
       "id": "dept-05",
       "jobs": [
-        "JB08500"
+        "JB08633"
       ],
       "lastJob": null,
       "name": "办公室部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 312 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 758 分钟。",
       "shortName": "办2",
-      "sinceMinutes": 312,
+      "sinceMinutes": 758,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -103,13 +99,13 @@
       ],
       "id": "dept-06",
       "jobs": [
-        "JB09150"
+        "JB09161"
       ],
       "lastJob": null,
       "name": "办公室部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 165 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 757 分钟。",
       "shortName": "办3",
-      "sinceMinutes": 165,
+      "sinceMinutes": 757,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -165,12 +161,12 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 1 号",
-      "reason": "近 3 小时有进行中的调用。",
+      "reason": "有 1 项等你确认；最早一项已等 798 分钟。",
       "shortName": "技1",
-      "sinceMinutes": 15,
+      "sinceMinutes": 798,
       "standby": false,
-      "state": "busy",
-      "waitingCount": 0,
+      "state": "waiting",
+      "waitingCount": 1,
       "zone": "技术区"
     },
     {
@@ -181,9 +177,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 495 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1324 分钟。",
       "shortName": "技2",
-      "sinceMinutes": 495,
+      "sinceMinutes": 1324,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -197,9 +193,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 1126 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1955 分钟。",
       "shortName": "技3",
-      "sinceMinutes": 1126,
+      "sinceMinutes": 1955,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -215,43 +211,43 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 5843,
+      "sinceMinutes": 6673,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-09T18:00:43+11:00",
+  "generatedAt": "2026-12-10T07:49:56+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 0,
-    "light": "green",
-    "text": "正常"
+    "heartbeatAgeMin": 838,
+    "light": "yellow",
+    "text": "心跳旧了"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-09T17:57:18+11:00",
+      "modifiedAt": "2026-12-09T23:02:40+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
     "handoffs": {
-      "modifiedAt": "2026-12-09T17:55:52+11:00",
+      "modifiedAt": "2026-12-09T22:21:28+11:00",
       "name": "log.md",
       "status": "ok"
     },
     "jobs": {
-      "modifiedAt": "2026-12-09T17:45:50+11:00",
+      "modifiedAt": "2026-12-09T22:21:28+11:00",
       "name": "Job承办表.md",
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-09T18:00:17+11:00",
+      "modifiedAt": "2026-12-09T18:00:18+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-09T15:30:31+11:00",
+      "modifiedAt": "2026-12-09T19:12:53+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
