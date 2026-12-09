@@ -2,6 +2,8 @@
   "addresses": {
     "JB07745": "19 Mcclares Rd, Vermont",
     "JB08500": "165 Coolart Rd, Hastings",
+    "JB08853": "57 Evelyn St, Clayton",
+    "JB08937": "23 Thomas St, Clayton",
     "JB09423": "2/38 Sylvia St, Dandenong North",
     "JB09425": "365 Lonsdale St, Melbourne"
   },
@@ -16,9 +18,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 720 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 722 分钟。",
       "shortName": "报1",
-      "sinceMinutes": 720,
+      "sinceMinutes": 722,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -34,9 +36,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 19 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 20 分钟。",
       "shortName": "报2",
-      "sinceMinutes": 19,
+      "sinceMinutes": 20,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -52,9 +54,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 165 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 167 分钟。",
       "shortName": "报3",
-      "sinceMinutes": 165,
+      "sinceMinutes": 167,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -70,9 +72,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 60 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 61 分钟。",
       "shortName": "办1",
-      "sinceMinutes": 60,
+      "sinceMinutes": 61,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -88,26 +90,31 @@
       ],
       "lastJob": null,
       "name": "办公室部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 22 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 23 分钟。",
       "shortName": "办2",
-      "sinceMinutes": 22,
+      "sinceMinutes": 23,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
       "zone": "办公室区"
     },
     {
-      "evidence": [],
+      "evidence": [
+        "codex调用记录.md"
+      ],
       "id": "dept-06",
-      "jobs": [],
+      "jobs": [
+        "JB08853",
+        "JB08937"
+      ],
       "lastJob": null,
       "name": "办公室部门 3 号",
-      "reason": "没有待确认项，也没有未收口事项或近期活动。",
+      "reason": "有 1 项等你确认；最早一项已等 0 分钟。",
       "shortName": "办3",
-      "sinceMinutes": null,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "idle",
-      "waitingCount": 0,
+      "state": "waiting",
+      "waitingCount": 1,
       "zone": "办公室区"
     },
     {
@@ -160,9 +167,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 718 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 719 分钟。",
       "shortName": "技1",
-      "sinceMinutes": 718,
+      "sinceMinutes": 719,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -176,9 +183,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 205 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 206 分钟。",
       "shortName": "技2",
-      "sinceMinutes": 205,
+      "sinceMinutes": 206,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -192,9 +199,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 836 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 837 分钟。",
       "shortName": "技3",
-      "sinceMinutes": 836,
+      "sinceMinutes": 837,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -210,23 +217,23 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 5553,
+      "sinceMinutes": 5555,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-09T13:10:52+11:00",
+  "generatedAt": "2026-12-09T13:11:56+11:00",
   "loop": {
     "allGreen": "no",
-    "heartbeatAgeMin": 2,
+    "heartbeatAgeMin": 1,
     "light": "green",
     "text": "正常"
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-09T13:02:48+11:00",
+      "modifiedAt": "2026-12-09T13:11:53+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -241,15 +248,15 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-09T13:08:14+11:00",
+      "modifiedAt": "2026-12-09T13:10:55+11:00",
       "name": "summary.md",
       "status": "ok"
     },
     "waiting": {
-      "modifiedAt": "2026-12-09T13:03:14+11:00",
+      "modifiedAt": "2026-12-09T13:11:39+11:00",
       "name": "待确认清单.md",
       "status": "ok"
     }
   },
-  "waitingTotal": 8
+  "waitingTotal": 9
 }
