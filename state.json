@@ -2,7 +2,6 @@
   "addresses": {
     "JB08535": "1 Lowe Ct, Doncaster East",
     "JB09161": "10 Milton Pde, Malvern",
-    "JB09319": "7 Murdo Rd, Clayton",
     "JB09407": "21 Dudley St, Brighton",
     "JB09425": "365 Lonsdale St, Melbourne"
   },
@@ -17,9 +16,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 1006 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1007 分钟。",
       "shortName": "报1",
-      "sinceMinutes": 1006,
+      "sinceMinutes": 1007,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -35,9 +34,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 1225 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1226 分钟。",
       "shortName": "报2",
-      "sinceMinutes": 1225,
+      "sinceMinutes": 1226,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -58,21 +57,17 @@
       "zone": "报价区"
     },
     {
-      "evidence": [
-        "codex调用记录.md"
-      ],
+      "evidence": [],
       "id": "dept-04",
-      "jobs": [
-        "JB09319"
-      ],
+      "jobs": [],
       "lastJob": null,
       "name": "办公室部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 53 分钟。",
+      "reason": "没有待确认项，也没有未收口事项或近期活动。",
       "shortName": "办1",
-      "sinceMinutes": 53,
+      "sinceMinutes": null,
       "standby": false,
-      "state": "waiting",
-      "waitingCount": 1,
+      "state": "idle",
+      "waitingCount": 0,
       "zone": "办公室区"
     },
     {
@@ -87,7 +82,7 @@
       "name": "办公室部门 2 号",
       "reason": "近 3 小时有进行中的调用。",
       "shortName": "办2",
-      "sinceMinutes": 25,
+      "sinceMinutes": 27,
       "standby": false,
       "state": "busy",
       "waitingCount": 0,
@@ -103,9 +98,9 @@
       ],
       "lastJob": null,
       "name": "办公室部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 1236 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1237 分钟。",
       "shortName": "办3",
-      "sinceMinutes": 1236,
+      "sinceMinutes": 1237,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -161,9 +156,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 1277 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1278 分钟。",
       "shortName": "技1",
-      "sinceMinutes": 1277,
+      "sinceMinutes": 1278,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -177,9 +172,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 1803 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 1804 分钟。",
       "shortName": "技2",
-      "sinceMinutes": 1803,
+      "sinceMinutes": 1804,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -193,9 +188,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 468 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 469 分钟。",
       "shortName": "技3",
-      "sinceMinutes": 468,
+      "sinceMinutes": 469,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -211,14 +206,14 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 7152,
+      "sinceMinutes": 7153,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-10T15:48:58+11:00",
+  "generatedAt": "2026-12-10T15:50:01+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -227,7 +222,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-10T15:48:22+11:00",
+      "modifiedAt": "2026-12-10T15:49:04+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -242,7 +237,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-10T15:48:33+11:00",
+      "modifiedAt": "2026-12-10T15:49:35+11:00",
       "name": "summary.md",
       "status": "ok"
     },
@@ -252,5 +247,5 @@
       "status": "ok"
     }
   },
-  "waitingTotal": 7
+  "waitingTotal": 6
 }
