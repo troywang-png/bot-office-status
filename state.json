@@ -18,7 +18,7 @@
       "name": "报价部门 1 号",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "报1",
-      "sinceMinutes": 366,
+      "sinceMinutes": 368,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
@@ -34,9 +34,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 4520 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 4521 分钟。",
       "shortName": "报2",
-      "sinceMinutes": 4520,
+      "sinceMinutes": 4521,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -52,9 +52,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 229 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 230 分钟。",
       "shortName": "报3",
-      "sinceMinutes": 229,
+      "sinceMinutes": 230,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -70,12 +70,12 @@
       ],
       "lastJob": null,
       "name": "办公室部门 1 号",
-      "reason": "近 3 小时有进行中的调用。",
+      "reason": "有 1 项等你确认；最早一项已等 0 分钟。",
       "shortName": "办1",
-      "sinceMinutes": 10,
+      "sinceMinutes": 0,
       "standby": false,
-      "state": "busy",
-      "waitingCount": 0,
+      "state": "waiting",
+      "waitingCount": 1,
       "zone": "办公室区"
     },
     {
@@ -86,9 +86,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "办公室部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 515 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 516 分钟。",
       "shortName": "办2",
-      "sinceMinutes": 515,
+      "sinceMinutes": 516,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -188,9 +188,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 60 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 61 分钟。",
       "shortName": "技3",
-      "sinceMinutes": 60,
+      "sinceMinutes": 61,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -206,14 +206,14 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 10446,
+      "sinceMinutes": 10447,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-12T22:43:35+11:00",
+  "generatedAt": "2026-12-12T22:44:39+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -222,7 +222,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-12T22:36:50+11:00",
+      "modifiedAt": "2026-12-12T22:44:03+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -237,7 +237,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-12T22:42:58+11:00",
+      "modifiedAt": "2026-12-12T22:44:00+11:00",
       "name": "summary.md",
       "status": "ok"
     },
@@ -247,5 +247,5 @@
       "status": "ok"
     }
   },
-  "waitingTotal": 4
+  "waitingTotal": 5
 }
