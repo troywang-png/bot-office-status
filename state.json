@@ -1,7 +1,7 @@
 {
   "addresses": {
-    "JB06795": "457-459 Boronia Rd, Wantirna South",
     "JB08857": "34 Mcclares Rd, Vermont",
+    "JB09407": "21 Dudley St, Brighton",
     "JB09425": "365 Lonsdale St, Melbourne"
   },
   "departments": [
@@ -11,13 +11,13 @@
       ],
       "id": "dept-01",
       "jobs": [
-        "JB06795"
+        "JB09407"
       ],
       "lastJob": null,
       "name": "报价部门 1 号",
-      "reason": "有 1 项等你确认；最早一项已等 9 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 10 分钟。",
       "shortName": "报1",
-      "sinceMinutes": 9,
+      "sinceMinutes": 10,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -33,9 +33,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 4599 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 4600 分钟。",
       "shortName": "报2",
-      "sinceMinutes": 4599,
+      "sinceMinutes": 4600,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -51,9 +51,9 @@
       ],
       "lastJob": null,
       "name": "报价部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 307 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 309 分钟。",
       "shortName": "报3",
-      "sinceMinutes": 307,
+      "sinceMinutes": 309,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -81,9 +81,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "办公室部门 2 号",
-      "reason": "有 1 项等你确认；最早一项已等 594 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 595 分钟。",
       "shortName": "办2",
-      "sinceMinutes": 594,
+      "sinceMinutes": 595,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -181,9 +181,9 @@
       "jobs": [],
       "lastJob": null,
       "name": "技术部门 3 号",
-      "reason": "有 1 项等你确认；最早一项已等 139 分钟。",
+      "reason": "有 1 项等你确认；最早一项已等 140 分钟。",
       "shortName": "技3",
-      "sinceMinutes": 139,
+      "sinceMinutes": 140,
       "standby": false,
       "state": "waiting",
       "waitingCount": 1,
@@ -199,14 +199,14 @@
       "name": "新秘书",
       "reason": "部分状态来源不可用，暂时拿不准。",
       "shortName": "秘书",
-      "sinceMinutes": 10525,
+      "sinceMinutes": 10526,
       "standby": false,
       "state": "unknown",
       "waitingCount": 0,
       "zone": "中央前台"
     }
   ],
-  "generatedAt": "2026-12-13T00:02:29+11:00",
+  "generatedAt": "2026-12-13T00:03:34+11:00",
   "loop": {
     "allGreen": "no",
     "heartbeatAgeMin": 0,
@@ -215,7 +215,7 @@
   },
   "sources": {
     "codex": {
-      "modifiedAt": "2026-12-12T23:52:54+11:00",
+      "modifiedAt": "2026-12-13T00:03:32+11:00",
       "name": "codex调用记录.md",
       "status": "ok"
     },
@@ -230,7 +230,7 @@
       "status": "ok"
     },
     "summary": {
-      "modifiedAt": "2026-12-13T00:02:23+11:00",
+      "modifiedAt": "2026-12-13T00:03:25+11:00",
       "name": "summary.md",
       "status": "ok"
     },
